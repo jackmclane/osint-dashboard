@@ -1,6 +1,12 @@
-# Daily Brief — 2026-11-29 15:17 UTC
+# Daily Brief — 2026-11-30 18:45 UTC
 
 ## ⚠️ Signals to watch
+- **📈 'maritime' spike: 5 items in 6h (was 0)** — 5 events tagged 'maritime' in the last 6h vs 0 in the prior 6h.
+- **▼ 12pt swing: Will GTA VI win 6+ of its 8 categories at The Game Awards 2026?** — Manifold: 55% → 43% over ~24h
+- **▲ 14pt swing: Tug of War** — Manifold: 55% → 68% over ~24h
+- **▼ 12pt swing: Will Opportunity get at least one seat in the next NZ election?** — Manifold: 45% → 33% over ~24h
+- **▼ 11pt swing: Will New Zealand have another general election before EOY 2027?** — Manifold: 28% → 16% over ~24h
+- **📈 'maritime' spike: 5 items in 6h (was 0)** — 5 events tagged 'maritime' in the last 6h vs 0 in the prior 6h.
 - **📈 'geopolitics' spike: 35 items in 6h (was 5)** — 35 events tagged 'geopolitics' in the last 6h vs 5 in the prior 6h.
 - **📈 'policy' spike: 10 items in 6h (was 4)** — 10 events tagged 'policy' in the last 6h vs 4 in the prior 6h.
 - **▲ 32pt swing: Tug of War** — Manifold: 36% → 68% over ~24h
@@ -10,113 +16,54 @@
 - **📈 'geopolitics' spike: 5 items in 6h (was 0)** — 5 events tagged 'geopolitics' in the last 6h vs 0 in the prior 6h.
 - **📈 'conflict' spike: 9 items in 6h (was 2)** — 9 events tagged 'conflict' in the last 6h vs 2 in the prior 6h.
 - **▼ 12pt swing: Will the 7-day average ship traffic through the Malacca Strait be 250+ on January 31?** — Polymarket: 34% → 22% over ~24h
-- **▼ 13pt swing: The Consulate of the Russian Federation in Åland shut down permanently or temporarily befo** — Manifold: 50% → 37% over ~24h
-- **▲ 15pt swing: Will the 7-day average ship traffic through the Malacca Strait be 250+ on January 31?** — Polymarket: 21% → 36% over ~24h
-- **📈 'maritime' spike: 4 items in 6h (was 1)** — 4 events tagged 'maritime' in the last 6h vs 1 in the prior 6h.
-- **▼ 13pt swing: Will Rupert Lowe win UK 2029 elections?** — Manifold: 48% → 36% over ~24h
-- **📈 'conflict' spike: 5 items in 6h (was 0)** — 5 events tagged 'conflict' in the last 6h vs 0 in the prior 6h.
-- **▲ 11pt swing: Will there be at least 2 NOTAs at the SSE Riga SA Board elections?** — Manifold: 48% → 59% over ~24h
 
 ## By region
-### Unsorted (54)
-- [Will GTA VI win 6+ of its 8 categories at The Game Awards 2026?](https://manifold.markets/CalibratedGhosts/will-gta-vi-win-6-of-its-8-categori) — *Market/Manifold*
-- [Israeli leadership rivals begin talks to break election deadlock](https://www.bbc.co.uk/news/articles/c862pnqlx73wo?at_medium=RSS&at_campaign=rss) — *BBC World*
-- [Українські далекобійні удари охопили понад 2400 км від кордону і п  ять морів - NYT](https://unn.ua/news/ukrainski-dalekobiini-udary-okhopyly-ponad-2400-km-vid-kordonu-i-piat-moriv-nyt) — *GDELT/unn.ua*
-- [Starlink  u përdor nga Irani në operacione kundër forcave amerikane ?  Tërbohet  Musk](https://www.vloranews.com/starlink-u-perdor-nga-irani-ne-operacione-kunder-forcave-amerikane-terbohet-musk/) — *GDELT/vloranews.com*
-- [Qatar GP: Russell on pole ahead of frustrated Mercedes teammate Antonelli](https://www.aljazeera.com/sports/2026/11/29/qatar-gp-russell-on-pole-ahead-of-frustrated-mercedes-teammate-antonelli?traffic_source=rss) — *Al Jazeera*
-- [First Lady Melania Trump Hosts Foster Care & Military Family Children - C-SPAN](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNSDI5YmZyNGk2WG02QU1OS3Q3Q0dOT1FrUmozUUZScG0xY2lGY3pHcGNGV3JkYXVTS3JQZ3h5LWMyRnNOcHpCZVlCdWpGcmI2cFN6M0tPQ191LUt5bl9JWXRaQ2gtTVUzTmpaZjZzVGhwZU0xUWRsNV9aNXdCc2xWb0VsTXZHX210dl9JbTY5bF9YNEJEQlBSaG9ybmttQV9BMzBzaENUaGZBaHlKYlAtMklvQVA3X0ZOc3FsbmdWODNXZw?oc=5) — *Reuters World (via Google News)*
-- [Spaniards vote in general election with PM Sanchez in tight race](https://www.bbc.co.uk/news/articles/cxvg29m9393do?at_medium=RSS&at_campaign=rss) — *BBC World*
-- [Gadi Eisenkot, Benjamin Netanyahu discuss potential unity gov't, hold security briefing - The Jerusalem Post](https://news.google.com/rss/articles/CBMie0FVX3lxTE1RaXJNell5eWI4VzlVeUFPb1RzWEtucGhrVkt1cHZzMmNvOU8zV3U5YXh4bERKQXRDbmRlMnB1QkRROGJqQVB0LThUWVBaRndfQjRla2RyS2Z4VVh1dThwYm1XMGJXY3V0RlJGTVF2aG4wdnpxb2tZVmpIUQ?oc=5) — *Reuters World (via Google News)*
+### Unsorted (77)
+- [Tug of war](https://manifold.markets/stevancoles/tug-of-war-gZs2QC0C0P) — *Market/Manifold*
+- [Crypto Connection: How Cryptoassets Reshape Security Threats - Royal United Services Institute (RUSI)](https://news.google.com/rss/articles/CBMimAFBVV95cUxPbVNMSjBtRjVJVnhMLVdqWEVQU3RCbnNUbXFtMUxUVUZGZUNsZWpUYnUxMmpCb010clVQbVFrNk94WEJIYm5EV3BWajJYWVdocjFXYlVZUlZSMkNCS3lIS0xvaWhNQ3phZ0RmMWtsT0Q4eUc5UHBBNGZFVHpoTjZlbVVINGNYa3Z5bHpCVGI0QVNSeUNmZldueQ?oc=5) — *Reuters World (via Google News)*
+- [Did Jensen Huang threaten national security? Questions Nvidia's boss must answer](https://www.bbc.co.uk/news/articles/c6174w90yr4eo?at_medium=RSS&at_campaign=rss) — *BBC World*
+- [NASA selects Yank Technologies for lunar wireless power demonstration - Military Aerospace](https://news.google.com/rss/articles/CBMixAFBVV95cUxQTF9rbFBBOVZSMXNiQjNkalZBQW9ZdklXOXZZaVZPQ3gtQ2duV1JuQ0J6dVRVb0xWTFpOdndKTE9VTVNXS1VVcXpWd0d6SUFESWg3VkRWblRIZWRkZzd6NUNOTDZybkdxcXl0bndLMkhqSm1JdTBEX3BsMnBPYUNxaUFCdWNUR2hJR2ZZWEFpYlN1NE9VZDg2Tk1vVHVveWVXdUYwUHdyWjhKX2NkamxMWldheHlnYld3RjBjU2RnVzh1dkp6?oc=5) — *Reuters World (via Google News)*
+- [How likely are Manchester United to be relegated from the Premier League?](https://www.aljazeera.com/sports/2026/11/30/how-likely-are-manchester-united-to-be-relegated-premier-league?traffic_source=rss) — *Al Jazeera*
+- [Spain faces government backed by far right for first time since Franco era – Europe live](https://www.theguardian.com/world/live/2026/nov/30/spain-conservative-far-right-alberto-nunez-feijoo-vox-pedro-sanchez-europe-latest-news) — *The Guardian World*
+- [Solana co-founder reveals all 16 Rust versions of Percolator suffered security failures within 24 hours - Crypto News](https://news.google.com/rss/articles/CBMihgFBVV95cUxOelV6V0RrWkZCeTBIcHpadDdFWlcxeEtZS0FmWWEyX2I2WTJUNk1kcHhkTFVydDlBRjd1UmpzSGJOZHQxSkstQTZjdzljTTNNM0xaSThDdmhLVEtLbXh4ZVhydnJlb2oteFJZUVdaWWhBbEpnd2lLODhPWnVOdURwaGc0TU1ZQQ?oc=5) — *Reuters World (via Google News)*
+- [DeepSeek V4 Pro is safer, but security remains vulnerable - Techzine Global](https://news.google.com/rss/articles/CBMipAFBVV95cUxOQkN6dE1samdyWW9uRk5INWxodXYxTk1KRXdrbmV1UWJkTkxwQjFDenh0TGE1amJNbzRDVFVRLUpyRl9VMnJPelliY25iSENiazN1ZjltSFA4WldqNU1pYWZkSkFoNXFzcGJibHh3bnM1ekNtX1N3NnRtbU5JMTlBTC03QjJPWTJkaGU5bXhMUUV2di01YUhaeHpWNXdicXpHWGJRaQ?oc=5) — *Reuters World (via Google News)*
 
-### Middle East (22)
-- [Iran Used Starlink to Launch Attacks Against the US - Мілітарний](https://news.google.com/rss/articles/CBMijAFBVV95cUxPTTFVQjNkQVhSM29WcFRTdGpxOWZoa3BtRk5vZ1RLM1Y5MWtkY2tpdUt3QUdzc3FUb2VJMU5tU3ByQnZGSmRGclVxX2NNbG9YVk05a0tBblFPUG9SMGU5U3QxN05YeU9jcFcyY2c1d21LeWRfOFpmeHBtS1lOTHpZU3Zpckh2VHM3SmxGZQ?oc=5) — *Reuters World (via Google News)*
-- [UNIFIL withdrawal puts southern Lebanon in limbo](http://www.iranherald.com/news/279467691/unifil-withdrawal-puts-southern-lebanon-in-limbo) — *GDELT/iranherald.com*
-- [Pakistan will send troops, support Saudi Arabia after Houthi attacks - South China Morning Post](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPNThPSGZBZkFrZkR3R3piaTdaVjRoTUs2UjVSZTlmNjJJY25sNGxHSTQybnBGN1c5YVlTdy0tWFktWXdZUzZOLUdQN01sTC1EN1NKeVJQeUxHenI2S25IQng0czByMG5WcGRqSTAwUFFqN25YZmJxclNEOVp2dUtmMHBQR25haDh1UEczNnNoV0RHM25nTUlPUE1OT0liSUNqQTRlQzRPcWQ1OU9weVlDbFZoMXlPa3NjOVNOQXZSeXN3SEU?oc=5) — *Reuters World (via Google News)*
-- [Doctors Without Borders Denounces Staff Deaths in Gaza - Global Arab Network](https://news.google.com/rss/articles/CBMipwFBVV95cUxPNkxKcHU0UDRONHBkQjBvMFFaaE54VnQ0OWxxWkRPSEppbFgwNURJTTVIUjNRSXU5WGItcjVGaWt4ZkNva1RqZFY4OHRONGxpd2RHd25vNUYtOXhlQzBTQzBDNzBBQ0lqbUNxODB3SkN2eldyNGxna3J5b1pxbC1yQmhGQW1DcVA5UTY0TDBWZzUzZExvYTluY1d0QmtDRS1LVDctMzl4UQ?oc=5) — *Reuters World (via Google News)*
-- [Israel Election 2026 Live Updates: Eisenkot, Netanyahu race to build government - The Jerusalem Post](https://news.google.com/rss/articles/CBMifkFVX3lxTE5yZlkyaVlTQnRyMkg2TFVINkprY0lnbVV0bDZKVW8yM3A2d1l2bEY2TjU2bF9XWUY5b2MxOHRpN3ZIYTRtMDAxdG0yOFJRT0dtandVQy1kSmJ1SFdRRjB2Q2tFNHZRTWZhYnd2Mmhxb2ZTWG9qSlJvcElqaWVGZw?oc=5) — *Reuters World (via Google News)*
-- [Egypt Trades Summitry and Mediation for Primacy on the Nile, Horn and Red Sea - horn review](https://news.google.com/rss/articles/CBMisAFBVV95cUxNTjJKczB6a2ZDLU9Qdkx2RnItbm9MdFZzSF94MmVTQ1UyYmNIVUxVMENBOGZLcjZzd1ZRZDJkZmpkXzBtaVhybl9KWGtYYVNzaTRWcWFNbTBBbHZTYzZSRXVSclJJYkZjczd5WlZBbGExNlU2TENwaXNiT19UTWlMMkRfbXItdnVMelVvNE5LbmNyamxNXy13dkg1VTlDSDExMXhlOTlfMG03c3d3MExNVw?oc=5) — *Reuters World (via Google News)*
-- [Iran’s Thalassemia Association: 600 Patients Have Died Due to Medicine Sanctions - WANA News Agency](https://news.google.com/rss/articles/CBMinwFBVV95cUxPNEZmWlBBLTZPWFJlRmxJM1NQbXoyN0hPTzBBSHhBRldzSG5MRmRSaUV5eTdXMi11TFo5SmVxX3B5WTl4dVJxWXY1WWpyc0VBcE5CeEZmVHdlZW9JaVhxWmFnUjJqX280SllwRC1oalpKa0tRcEF0US1SQ3dHTlZrcHBvUTdEeURwdWRJNHNOQWxtV0pKU3Z2cFQxV1Y1OHM?oc=5) — *Reuters World (via Google News)*
-- [Trump administration officials are moving to military bases due to threats from Iran - Цензор.НЕТ](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOWTZZZTNhaThjNThWUFBWZmZIWkFvdWYxT2ZBeC1MZExwUV9DWWxtOUJqdjlOU1RZTnl4R1h5VFVpbmRnZzRjQjlCb0FkaGtuMkFhdTUxMWVSSlVzNXE0U0NzZTFEUFMxX1pXVjdPaG9VLXBUQ3NwTWs5Zlgtc1R4YWpCQ0tfRlU2OVJncFJuYS1OWFZ2TFBUZ3FncjBFNno1NlI2TjM2VjY5QTl3VUw3MVgzWlZiRWtoRUlzdHBpa0w?oc=5) — *Reuters World (via Google News)*
+### Middle East (19)
+- [Iran calls seized Starlink equipment 'lawful spoils,' mum on military use - The Jerusalem Post](https://news.google.com/rss/articles/CBMiakFVX3lxTE9kemhsYzQ4blVpNklFM0lGR0hoVTJYSXR2b05UcVpwclotOEVpRGl0N2dJNDRScTVtZ0VqM3RYazJ3dE10bFNFMG1meVJ4c2ZSSjlqNlZqMW9NWnhRMDVNLTFOZzJ0UnVTUkE?oc=5) — *Reuters World (via Google News)*
+- [Yemen’s al-Alimi vows to continue military operation, break siege of Taiz - سانا](https://news.google.com/rss/articles/CBMiUEFVX3lxTE81cFM4bkU0clQzZVUyM2xTQk5yQ21wa295RTlMWFpoWUhmd2x1bk5ZcHNnRXc1Yk9RYWh1NU16TXdudHpyXzhsTzJjS1BVVUc0?oc=5) — *Reuters World (via Google News)*
+- [Iran moves to restructure intelligence system after Israeli security breaches - Free Press Kashmir](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOQnp3ZXlKM0JtOVVmY2dCTERsVHVjRWdjUWVlQVNzcUJBc0M1a0twZTJWWDZ6TnROX3llT2p4UDBNdXFwSUR0Mi04Nms5V0cxNnJkOVFMVmNxTjhZbEtmdFVOcUFldXhNeWQ3bGxrRjhPZGlBQVJLV09CZEZDcjhCVGNUTmkydjZRem1zWFAzWElHN1VENGxHNmdJbC1iWDNiRmtKWHpXOEpOejNJamw4SGtESDZDWmJ6amFZ0gHAAUFVX3lxTFBUV051MVNJa2dVR2M0dzl5bVBMOUd2aVh3dk1lZ3FXRV9lc2NnV1Q5OHU3c0p5MjhDUktZTXZTZko1N2dFQVpmMU1FVks4WEJQQjhJdUIwTzBZUF9WeVZmVlpvbTV0UE1LSWxWd2gyRjZkWDRyYWQ5SlhSc2p0LVJObTRoeGVuOXdKTWd1SlZZVVF5Q1dablhwblZFUFdmYnRHcmtEa1NKRGVsbmh0ZU9DaGd5R1RGOEJiZ2d1Vm9ncQ?oc=5) — *Reuters World (via Google News)*
+- [WHO Reports Nearly 12,800 Dead , Injured as Conflict Escalates in Yemen - Yemen Online](https://news.google.com/rss/articles/CBMiWEFVX3lxTE9UenJrMV8tU2pDelA0dUU4Y0pLNHpZZElaU1RJWm5YNDZ3bGYwRVF2Vmd6MW96UmQ0MVBVcEdVZGxfN2xURDJDS3VTYkFZWVkzOFpTNTFDSVE?oc=5) — *Reuters World (via Google News)*
+- [The Week in Charts: Saudi Red Sea port calls plunge as Houthi threat drives shipping dark | Geopolitical conflict tops shipping’s list of risks for 2027 - Lloyd's List](https://news.google.com/rss/articles/CBMilAJBVV95cUxQN3BiUHY5UTZWQ3pvaFhFODBJeGlxWTB5YXdzNEFEcmRfTks5SjBPUlR3Tzg2MVRKT2EwUFZMLUcyZy1CXzd4eWRMN3A4SjNEbjBjNTdoUHVJM2NEVkFhb29OVWZtY0RZNGI1OXg2WkhpZnFhYWMzbWxVbU9PN3V2cmxGRkdDd0V6XzJrU1BtRTAyR2F4bmM2QTd1cWpXVUpIazJoSGw5M25oWDRTUkRQM0xDUzg4WV9RNmZiZl94TGxDS19sd2pjVmdXX25GUXd0UWoxdmRQTG4xc1M3VF9nc0R6Z0hSc3F1QUd2R1p1aUVENmVodzA4d1U3NnZTQ1Frb2VQRHQxdUpRMHd0MWdqM1FpaWI?oc=5) — *Reuters World (via Google News)*
+- [From Conflict Lines to Power Lines: Energy Cooperation Between Israel, Syria and Lebanon - Begin-Sadat Center for Strategic Studies](https://news.google.com/rss/articles/CBMirwFBVV95cUxNaENISk1HejVoQjlvMXVVOEE2ZG5rVEtVQnQ5Q2x4b19wVFR3Ui1BdGJScEV5QUllQUVQd1o1ejhvLU14MWRoTHExWUZpYjNmaDF4S05qYjE0a1dSY2F5bU0yWlBsX0xzWlV2Y29hSFkzTHdjd19zWHNOQ0Y2U0lZRVE4am0zRENwT3NsRG04UGNrcExHTUdFSmJUNnZTYXpzZnAxZU5jQWxheEFlR0NZ?oc=5) — *Reuters World (via Google News)*
+- [Exclusive: Iran’s top security official vows to inflict ‘economic crisis’ if US restarts conflict - Egypt Independent](https://news.google.com/rss/articles/CBMixgFBVV95cUxNbFZCYkx4TTVZTnNob0haWnVxR2dhZmJOdXQxMThMaFpyOHdqVjVTRHE4SWVBSF9hM0ZRQnE0VXhUT3lGV25WbWEtQm5kLThhblJNdnROQUFubFBucmVhY3BuV3pQWHpvSERnYmItZGc3NlVtSHpDRmV5eDhmeEJySm9SSGhuaWFKLUpYZkJxU2dURzNXWl8tcjRnRXhzS01uNEkxUzEySDJGa0ZBS0wwcnRkRmg1ZDNDRGtyNFZFVFBpMEc0dHc?oc=5) — *Reuters World (via Google News)*
+- [Israel Election 2026 Live Updates: Eisenkot, Netanyahu race to build government - The Jerusalem Post](https://news.google.com/rss/articles/CBMifkFVX3lxTE9GX2YtdFlLVWx3cjlab0tmbmxZdGdDUnZseUphNm1KV0VhVW1sMlI5S2ZFeXNDbzFQNnE0ZVppTUU4NzY0Qy1VS1NES0owMGhyWVMyOWdRWllnQnVaajZvblV1dmYtWHFvVzJycWtPTzlSVG5BMjBNUUEtRWYxUQ?oc=5) — *Reuters World (via Google News)*
 
 ### Indo-Pacific (12)
-- [China’s MSS on Al Jazeera: How Beijing Views the Network’s Coverage of China - Modern Diplomacy](https://news.google.com/rss/articles/CBMisgFBVV95cUxPY2EwblNQWVI5c09TOE9ZcG14dkk4Si0yaEpVQVBaNkdRWTFWZmFoZmFCaWtnNjZoSHVJcjBka1NCc2RpZmRxZVphc1hVcWUtRDZHN3BfekthWnV5azFoTDNfNm5pRlNPMWh5QXpPdGE1bXlCZzBWSC15Q2hlZ3BDVzljOW9PYVRBNDl1MEc5ODhSOFdkTkRpbk9xSVpuV3NhQjRPcHhCaDExTERDdHR5a0JB?oc=5) — *Reuters World (via Google News)*
-- [How North Korea built the world best army of hackers](https://abc17news.com/news/national-world/cnn-world/2026/11/28/how-north-korea-built-the-worlds-best-army-of-hackers/) — *GDELT/abc17news.com*
-- [India primary energy consumption to rise up to 2 . 5 times by 2047 : NITI Aayog Rajnath Ram](http://www.indiagazette.com/news/279472156/india-primary-energy-consumption-to-rise-up-to-25-times-by-2047-niti-aayog-rajnath-ram) — *GDELT/indiagazette.com*
-- [Myanmar opposition groups report more than 70 killed in military airstrikes - The Korea Times](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOREI0N3pndXBGbTZmTnVOcG03V1pkTjJMalF3WXpaOFpSQmdLd1licFVJeHBXRjhISWFyaFR1ZDFpSFh5Y3F2S0ZEdTNHOHFzRGIxampRVDlxVGthZlZmUWM3U1U2N290MUI4dF92VS1nbFA0cEhJa1V0c0hYUnRlYng2YlhLamh3c2x3XzkxUHR2dkR5X3JuZWRNd3VZVFQ0RFJja1JxdlExWE5YOEc4UWpYd2lOQkpPUWFF0gHAAUFVX3lxTE5yUDRNcVQ5bU41R2pSZC1wV2hJVTNldl9keDlVei1lbTJoaERsSEV6RHNZRDc0WVNoaFdOWWx5REZhLXNFcEszaVQ2aEh1ckFTdS0wVHc4dFZ2a1k5d1dvdUY0bkNLOURGOEgySWc2a0VpNjZQOHZiaWZEV19oaTA4c1FQbXVucHlaZVl6bDQ0R2JCRE1Gek9tSUxrelBCZ3l4TjdUUkhCUDNYTjJKcEtkTUVJbkZFZkNKSHktMGJHZg?oc=5) — *Reuters World (via Google News)*
-- [Firepower Troops Conduct Live-Fire Assessment - China Military Online](https://news.google.com/rss/articles/CBMic0FVX3lxTE1VbEVTSDJQTWZZZUN5WnUyUGtUTGNYVUpwbDM2eEJlS2EyUnMzOEU3M0hxampQSnlDbXBMaWJpUTZjNktRcnVOLVAtVWR0bHdHdGJ5cFREc3laNERRaEJzR0VsamplbjVya0JNcWE1dmY4Zkk?oc=5) — *Reuters World (via Google News)*
-- [Malaysia says air force drug-smuggling case mastermind fled during arrest - South China Morning Post](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPUGdSSFpSMjRrZ2NpX0cyVzBqcEMzbmljRlVON3dKbUYxVkhrdllEcG1Hb2hxaGc2dVd4TmY1XzloYTZpb3Bwb0NPZUFiRkx3RzRXUDEyYzd2LUpKY0RoUFRiYmtZMk9MOGdGNy1NbHZyMHcwLXNWV0xTYjl1cDYxV0haMWh1OHFmYVY1X1QtUHR1b0QzSDhWdGY1UWtld1ZPRk55WEhwVnN6MnhwWk1jbXVxNmljUGsxRlgwTTFROURQLWUtZWxLSVBzYWZaLUds0gHQAUFVX3lxTFBHdGR1UUI2RXlsaUNYWVBpOG03M2lVTkhsSVFsMGVHMEx0UWExVEFDTXotd0VjTmFaa0dlaUdzOFpSa2MwdEpvdk5VVDhDc1NOeURDUWw3cHJoQWhTX0VFRThkazM2U2hWZVdNWnZLUkE0elYxdm9pWklsNGtYb1RQeHdXdlltdHhhcW1fdXNCa1BUWE84am9NRUlCaG9iRmozSENxeXJWOTlid2lHbjhGSno5Y2Q3bzNER0JTclRkcVZobGd3Qnl3Q29za3pNVlI?oc=5) — *Reuters World (via Google News)*
-- [China insists on ‘reunification’ after Taiwan governing party’s poll gains](https://www.aljazeera.com/news/2026/11/29/china-insists-on-reunification-after-taiwan-governing-partys-poll-gains?traffic_source=rss) — *Al Jazeera*
-- [Hong Kong to use AI to bolster cyber defences amid wave of hacking incidents - South China Morning Post](https://news.google.com/rss/articles/CBMizgFBVV95cUxPdXp1M1RJeTRLbDBMQlRVakt3UWxJSDk4X2JJMUhsUnRmUlZJRUFVeUpEc2xjRGhFc3NqMXlQS0pMRHE1cWhBN1doV0pkSy05dGNnM3dqMWhVQ3o0dHhXYVptOVNnSHJHTTZUcTV0QThDZXlIS0lqX0RwMzEtQlBOSUhTQWo2WlFaQ2E2MnlySUwzek5IMGFBTjFWODZaVVNqTDBESlU1ZDZhTHVkVVdCbnRZc2UxNjdqR0FFUDYxdXBWbWl0cFRCNHJrbG9hd9IBzgFBVV95cUxQTHQ1MS1kb0lfcWpRY05QVVRKcnB5WGpFa2RTSVFxTlRLRUExeGxNb0ZHSEVTQ1VSYmpYY0pXQ0lLdC0zR3h3a2VMUGU3NjBJTGJvRVV0UWhQMzlMNkJydGdpNFA5cHJzN2xhalpKZlN5RktUSC0zSlhtME43ZEstWXZUeWJnUkZySVN2N1ZBeGV3dGJKSnFkU0FqcERhWVZCS2E2b2tzMnlhUERBTllVMnpmTzB6bi1vU1NIZm5VVVI0ZHpkZmk2WWc2RkF4QQ?oc=5) — *Reuters World (via Google News)*
+- [Record-breaking dos Santos, Russell named World Athletes of the Year](https://www.aljazeera.com/sports/2026/11/30/record-breaking-dos-santos-russell-named-world-athletes-of-the-year?traffic_source=rss) — *Al Jazeera*
+- [Rodrigo Duterte trial begins over killings during Philippine ‘war on drugs’](https://www.theguardian.com/world/2026/nov/30/rodrigo-duterte-trial-begins-over-killings-during-philippine-war-on-drugs) — *The Guardian World*
+- [Kim Jong-un heading to China for state visit hosted by Xi Jinping](https://www.theguardian.com/world/2026/nov/30/kim-jong-un-china-state-visit-hosted-by-xi-jinping) — *The Guardian World*
+- [Why is N Korea's Kim Jong Un going to China?](https://www.bbc.co.uk/news/videos/cqy0eywzln33o?at_medium=RSS&at_campaign=rss) — *BBC World*
+- [US defense tech firm Shield moves directly into South Korea's military AI market... "IP for development code belongs to South Korea" - BigGo Finance](https://news.google.com/rss/articles/CBMidkFVX3lxTE1fV29mczkyTkVIU19rS3ZZS2s1R3ZybW5LdHIxQ3QzbTNoX1hybVhfTXNtYVM1R0F5QUR6ZGtpWkt4X1pNWWtGTllkb3Fod0U0OGc4ZTk4SThyX2ZtdFQzRHhPYzMwc1AyWUZuQndvdTlnR2ZzZnc?oc=5) — *Reuters World (via Google News)*
+- [Pakistan’s first astronaut returns to Earth after historic space mission](https://www.aljazeera.com/news/2026/11/30/pakistans-first-astronaut-returns-to-earth-after-historic-space-mission?traffic_source=rss) — *Al Jazeera*
+- [China looks set to unveil J-10CSE twin-seat export fighter at Zhuhai air show - South China Morning Post](https://news.google.com/rss/articles/CBMixwFBVV95cUxOSTZyV0M3aTJlMS1XOUpjaEhZc0tpcUFQN3pPQTFGNFk2MmtvUzRoOUhjMlBKbmlPUXdLcXN0bXlJSmVlSFNTSFBIbDBYbEQ5V2RicV9xZUlhaXJHNzBnYmFYZGpiNmg5UEdWVWxWRDc5NFFCcHNrWGQ2Rmk0N3NtWEhfWWpSbG1UdFUzZDc0bHZXcFBjYlBOWmZfWHZQczhESE9MWTA3NFg4eGNiXzFrNmxROHFHUWg5bDUyR3FMZkh5VnlBTHNV0gHHAUFVX3lxTE1saTZXc1hORWJqRGNvc2NBV3dGUDF4N3lnU1V6NmVDWUI1aHNlWUZteDdsQ1EwUi15ajVScGRCVE9kUHF3dkxPanUtNXYxWDZrNWRUY084eU1yWmhLM1FZd0xSNjJldHJmeWhBSHhGeUtLQjVnazVMNjA1ZF9UdlNEdkZzcVdxTDFNaXFweFlTYzdocGpWQnkyZDd0T1V0QUw3YzhscW9uX2R4NV9VU2tLQ1JOZDNSMGxZczRyd193RWJVRjdSNEU?oc=5) — *Reuters World (via Google News)*
+- [Kim Jong Un to visit China, says state media](https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss) — *BBC World*
 
-### India (5)
-- [Maatrubhumi : Vivek Oberoi Reacts To Salman Khan War Film ; Says  Koi Bhi Film Jo Humare ....](https://www.filmibeat.com/bollywood/news/2026/maatrubhumi-vivek-oberoi-reacts-to-salman-khans-war-film-says-koi-bhi-film-jo-humare-539651.html) — *GDELT/filmibeat.com*
-- [લગ્નમંડપ પર મ્યાનમારની સેનાની એર સ્ટ્રઈક , 30થી વધુના મોત , સત્તાપલટા બાદથી 1 લાખથી વધુના જીવ લીધા](https://www.gujaratsamachar.com/news/international/myanmar-army-air-strike-on-wedding-hall-more-than-30-dead-more-than-1-lakh-lives-lost-since-coup-99391248819) — *GDELT/gujaratsamachar.com*
-- [Without independence , Bangladesh would still be under](http://www.calcuttanews.net/news/279472332/without-independence-bangladesh-would-still-be-under-boots-of-pak-military-sheikh-hasina-alleges-custodial-killings-of-1971-veterans) — *GDELT/calcuttanews.net*
-- [Sheikh Hasina Awami League calls nationwide shutdown , roads blocked and fires set amid two - day protest](http://www.calcuttanews.net/news/279472329/sheikh-hasina-awami-league-calls-nationwide-shutdown-roads-blocked-and-fires-set-amid-two-day-protest) — *GDELT/calcuttanews.net*
-- [IFFI 2026 : Rishab Shetty bags Best Actor ,  Hanuman Ansh  wins honours ; see full list](http://www.calcuttanews.net/news/279472439/iffi-2026-rishab-shetty-bags-best-actor-hanuman-ansh-wins-honours-see-full-list) — *GDELT/calcuttanews.net*
+### Europe (9)
+- [Prayers for peace in Ukraine amid 're-intensification' of conflict - www.christiantoday.com](https://news.google.com/rss/articles/CBMiogFBVV95cUxPZGo0TGI3ZDF0Vk5oUWo3TjhQakhWR3Z4TXVzT2xWQzluRnpPSHpnS24xUlNGUlY5enVyd1dPQVRUSzhrU3pXSjBCRFVZTUtqTkNzOFhtUjY3RVRiYXc4eWVDejRjSEh0SzhldFpna3BuX0VXaFpvWVc1aXZYdjVReFNGODNISzZsSFNSSU01Mk9QYkNqT3FKMGFvSjUtMzdQSkE?oc=5) — *Reuters World (via Google News)*
+- [EU drives fresh surge in global sanctions - TheBanker.com](https://news.google.com/rss/articles/CBMiekFVX3lxTE00Q2U3aWhxMERKZWFDVVRNSnBXaXREdGpCbnhiRUVNOGdDZGpaUEktX2FIVzUyRTVuY0UycXI3Xy1mOGtFeDd5SXVjelYxZGgtZVpiTGRCeGJWUDQyRGlCWkc2QWJiVU5XYzE5QVhHSkZDNjd6T3V2UjNR?oc=5) — *Reuters World (via Google News)*
+- [Trump hails Sanchez’s defeat as world reacts to Spain’s shift to the right](https://www.aljazeera.com/news/2026/11/30/trump-hails-sanchezs-defeat-as-world-reacts-to-spains-shift-to-the-right?traffic_source=rss) — *Al Jazeera*
+- [OPINION - Europe at the table: Why a wider format could unlock Ukraine talks - Anadolu Ajansı](https://news.google.com/rss/articles/CBMirwFBVV95cUxNcmFwdFJ4eHZSZERfdWp5TWtXRlRZcVkwek92ZWxMNk9PZktRRkNGb0J2d201cVc4UzRQa1JacGU4UGlRV0dHUFhfRWdmOW5FVy1Jb2dSeGFCZUVRd2ttTG10ZEpuNV83NGtLdllCSE0xMFBvc1NVd2xLZHREZ0JPRExPZGg4enVPQU50ODFTVDJITVpHMXQ1amhXb1J5ZGhfbjFYOExlb0RYbW5aQUF3?oc=5) — *Reuters World (via Google News)*
+- [Down the loophole: European subsidiaries continue to profit from trade with Russia’s military-industrial complex - https://theins.press/en](https://news.google.com/rss/articles/CBMiSkFVX3lxTE94RUcxRXZLYnlRVEtxdzdsNmlTb3pacE5tU3VBRUFRS0NoSWtmRUE4RUVBWXNZY3R5dWh3b3lPTHhPdUdEc3lQdDh3?oc=5) — *Reuters World (via Google News)*
+- [Russia Crypto Sanctions: Has The A7 Network Adapted To US Sanctions? - TradingView](https://news.google.com/rss/articles/CBMixAFBVV95cUxNWVlOYk93SzlaSjQ0SWI3cXhHSjlIcWpWZFRKTHVnT25PV3RaLW53Q2FXX0lFY29ST3YxUjI1ZDQxcHFfakx0aGROSHlWUEZVYThmNjM5bVczNWlVbk83MnZUWUNpTFZjclVVMEZQUU9ZMmpXUVk2a1FDekJUcnBzcWc3akJSbmVEbGhtd0ZnMU1VRUNDeUlweEo5R1lJTUstRTJWbWJ4OG9MRzJHcUVBLUp2ZmxFQXZhQmtkVTNnRkNEa1Bj?oc=5) — *Reuters World (via Google News)*
+- [Belgium Confronts the Consequences of Three Decades of Military Underinvestment - EU Today](https://news.google.com/rss/articles/CBMiY0FVX3lxTE10R1kxUU82TUdEZ2twb3dSU0J3RDA1dnN4QUFjSUt4dnFQeE1XZ2lUMWVZN3JLZ1REZmhLVmxKcDBoNGFZWmdUTk9RVDJfdXc4bWJ2OGRFdldTOGkwc3Mzbk5OMA?oc=5) — *Reuters World (via Google News)*
+- [Russia Imports $120M in Chinese Goods Tied to Decoys to Waste Ukrainian Munitions - The SOFX Report](https://news.google.com/rss/articles/CBMipAFBVV95cUxQa1VSdlVKQ2RfOVR3ZDNMb3o5YU9Rak9jQkhpSjRTX2RpTmN1Rk1lQnlEODh4WmR2amZUQVc0NTR0d2RaWGttdFVoSFFVZ1g4X1IySHRZZnJYSlM4VG5mTnRLc0g1dWVGVG90eUlFeW5mUG9kTC1EZzY4WmNOUm9SV28yeGVtdEV0MUF2VWd0OXR5TldnZzhNS3dJMUEtZktGWVJwWQ?oc=5) — *Reuters World (via Google News)*
 
-### Europe (4)
-- [Zelenskyy says Ukraine respects Libya’s sovereignty after Russian ships hit](https://www.aljazeera.com/news/2026/11/29/zelenskyy-says-ukraine-respects-libyas-sovereignty-after-russian-ships-hit?traffic_source=rss) — *Al Jazeera*
-- [Torna in Russia portando via il bambino , il processo](https://www.laprovinciadicomo.it/stories/premium/como-citta/torna-in-russia-portando-via-il-bambino-il-processo-o_4004810_11/) — *GDELT/laprovinciadicomo.it*
-- [High spending, low impact: Can Germany’s defence policy deliver on strategic ambition – and deter Russia? - Asociación Almendrón](https://news.google.com/rss/articles/CBMizwFBVV95cUxOZFByZERkSlRHQXlDcHlMR29mZmQwT29RY3RaVW1JbXZxSEVnMk1VS2RDZ3RyX2I1cGdsVDhpNkgwQ1RfTndGV3hQbkNpTWM3dTR2Qy02LTV6Ykduc1dqTDNGOFpGaEZjVHp2d05yRVBCLTFFdGJLSGlCUktQcVo2c2xnbTdMUHZ2eERNXy1JUy1Semp0YlA0Ym9lNmh1TEpQajhLTDBSTk5EMGNkaXNYVGlYSmNaZm9FY2VGenJ6VmFTbnNpY1NpaUNtVVB4X0k?oc=5) — *Reuters World (via Google News)*
-- [Zelenskyy rejects Trump’s deal that ‘makes Ukraine pay for war’](https://www.aljazeera.com/video/newsfeed/2026/11/29/zelenskyy-rejects-trumps-deal-that-makes-ukraine-pay-for?traffic_source=rss) — *Al Jazeera*
-
-### Greece (4)
-- [Μήνυμα Ιράν σε Ιράκ :  Μην επιτρέψετε στις ΗΠΑ να παρεμβαίνουν στις υποθέσεις μας](https://www.enikos.gr/international/minyma-iran-se-irak-min-epitrepsete-stis-ipa-na-paremvainoun-stis-ypotheseis-mas/2684185/) — *GDELT/enikos.gr*
-- [Παλαιστίνη : 79 χρόνια από την απόφαση του ΟΗΕ για δύο κράτη - Μια ειρήνη που παραμένει ζητούμενο](https://www.huffingtonpost.gr/diethnes/palaistini-israil-ohe-79-chronia-apofasi-dyo-krati/) — *GDELT/huffingtonpost.gr*
-- [Ισπανία : Ανοίγουν οι κάλπες στις πιο κρίσιμες εκλογές - Το μεγάλο στοίχημα του Σάντσεθ και η προοπτική εισόδου των Φρανκικών του Vox στην εξουσία](https://www.huffingtonpost.gr/diethnes/ispania-kalpes-ekloges/) — *GDELT/huffingtonpost.gr*
-- [Προϋπολογισμός 2027 : Νέες παροχές άνω των 3 , 5 δισ . ευρώ – Ποιοι και πότε θα δουν αυξήσεις εισοδήματος και φοροελαφρύνσεις , το χρονοδιάγραμμα](https://www.enikos.gr/economy/proypologismos-2027-nees-paroches-ano-ton-35-dis-evro-poioi-kai-pote-tha-doun-afxiseis-eisodimatos-kai-foroelafrynseis-to-chronodiagramma/2684203/) — *GDELT/enikos.gr*
-
-### Germany (3)
-- [S & P 500 : Diese Trading - Strategie setzt auf den US - Börsenschluss !](https://www.finanzen.net/nachricht/aktien/s-p-500-diese-trading-strategie-setzt-auf-den-us-boersenschluss-16091935) — *GDELT/finanzen.net*
-- [S & P 500 : Diese Trading - Strategie setzt auf den US - Börsenschluss !](https://www.finanzen.net/nachricht/trading/s-p-500-diese-trading-strategie-setzt-auf-den-us-boersenschluss-16091938) — *GDELT/finanzen.net*
-- [Vorgezogene Neuwahlen - Worum es bei der heutigen Parlamentswahl in Spanien vor allem geht](https://www.deutschlandfunk.de/worum-es-bei-der-heutigen-parlamentswahl-in-spanien-vor-allem-geht-100.html) — *GDELT/deutschlandfunk.de*
-
-### Nigeria (2)
-- [TRAVELOGUE : Oke Igbo : A Snap Visit to D . O . Fagunwa Hometown](https://www.premiumtimesng.com/entertainment/928733-travelogue-oke-igbo-a-snap-visit-to-d-o-fagunwas-hometown.html) — *GDELT/premiumtimesng.com*
-- [2027 Politics Watch : From INEC 453 - polling - unit discrepancy to Delta arrests , Shettima – ADC clash](https://www.premiumtimesng.com/news/top-news/928745-2027-politics-watch-from-inecs-453-polling-unit-discrepancy-to-delta-arrests-shettima-adc-clash.html) — *GDELT/premiumtimesng.com*
+### Africa (2)
+- [The Dynamics of Combating the Spread of Radical Islamist Organizations in the Sahel – A Situational Overview - International Institute for Counter-Terrorism](https://news.google.com/rss/articles/CBMixAFBVV95cUxNZXYwMVEzV2dEYnUzUnRwREc2VzhoUEZSVVZGaTFKU0E3QWotbUpHdXdMV05sZmN0MmJNR19rRm5BV1lkT0FKbzFXdkUyczlHSkZsUzVta2ZlTzM4RFdCMmZBLUxWdEN1ZWZNSGdudW1vRHk3bUdnckw0VW1ZRGk5ek1KZm16Y1VFbEx6djZDWkc5QWtsRTJuOUJ0R2NhLWJpQ2RnZEYzaG8wYTVrdU1jbjkxS21uWTJUR1RQbTY4WnJBRDVv?oc=5) — *Reuters World (via Google News)*
+- [Civilians reportedly killed in wave of covert UAE-US strikes in Somalia](https://www.theguardian.com/global-development/2026/nov/30/somalia-ghost-drone-secret-airstrikes-civilians-killed-us-uae-islamic-state) — *The Guardian World*
 
 ### Americas (1)
-- [Mexico and Canada women’s football teams qualify for World Cup, LA Olympics](https://www.aljazeera.com/sports/2026/11/29/mexico-and-canada-womens-football-teams-qualify-for-world-cup-la-olympics?traffic_source=rss) — *Al Jazeera*
-
-### Austria (1)
-- [Zum 80 . Geburtstag - Rudolf Buchbinder : „ Musik entsteht im Kopf](https://www.krone.at/4394501) — *GDELT/krone.at*
-
-### Russia (1)
-- [Йога после работы : как выйти из режима контроля и расслабиться за 15 минут](https://regions.ru/zdorove/chto-ja-sejchas-chuvstvuju-kak-joga-menjaet-fokus-vnimanija) — *GDELT/regions.ru*
-
-### Croatia (1)
-- [Zbog ovog čovjeka bukti rat između Moskve i Tokija . Divio se ruskoj kulturi , a onda je počela noćna mora](https://www.vecernji.hr/vijesti/zbog-ovog-covjeka-bukti-rat-izmedu-moskve-i-tokija-divio-se-ruskoj-kulturi-a-onda-je-pocela-nocna-mora-2017098) — *GDELT/vecernji.hr*
-
-### United States (1)
-- [Binance Sets Out Evolution into Global Financial Platform with Hong Kong Equities , Expanded AI Tools , Wider Payment Reach and a Broader Creator Ecosystem](https://www.floydct.com/online_features/press_releases/binance-sets-out-evolution-into-global-financial-platform-with-hong-kong-equities-expanded-ai-tools/article_acceedbf-f979-5e7b-a6f0-06d5ccbf5194.html) — *GDELT/floydct.com*
-
-### Israel (1)
-- [الكابينيت  يبحث دخول قوات دولية إلى غزة](https://pnn.ps/news/730733) — *GDELT/pnn.ps*
-
-### Vietnam (1)
-- [Lào Cai : Khởi tố 4 bị can trong đường dây mua bán hơn 31 . 000 viên đạn tạo áp](https://baomoi.com/lao-cai-khoi-to-4-bi-can-trong-duong-day-mua-ban-hon-31-000-vien-dan-tao-ap-c56629010.epi) — *GDELT/baomoi.com*
-
-### Ukraine (1)
-- [Італійське відлуння Бенгазі : якщо Рим хоче тривожитися , йому варто працювати з Україною](https://wz.lviv.ua/blogs/562469-yakshcho-rym-khoche-tryvozhytysia-iomu-varto-pratsiuvaty-z-ukrainoiu) — *GDELT/wz.lviv.ua*
-
-### Romania (1)
-- [Cum a folosit Iranul Starlink , serviciul de internet prin satelit al lui Elon Musk , în atacuri împotriva bazelor americane ?](https://ziare.com/iran-razboi/dezvaluiri-iran-razboi-starlink-elon-musk-2050536) — *GDELT/ziare.com*
-
-### Malaysia (1)
-- [One killed , two shot as Awami League , BNP supporters clash near Bangladesh Padma Bridge , police say](https://www.thestar.com.my/aseanplus/aseanplus-news/2026/11/29/one-killed-two-shot-as-awami-league-bnp-supporters-clash-near-bangladesh039s-padma-bridge-police-say) — *GDELT/thestar.com.my*
-
-### Bangladesh (1)
-- [পদ্মা সেতুর জাজিরা প্রান্তে আ . লীগ - বিএনপি সংঘর্ষে নিহত ১ , গুলিবিদ্ধ ২](https://www.dhakatimes24.com/2026/11/29/418037) — *GDELT/dhakatimes24.com*
-
-### Albania (1)
-- [Pse u pezullojnë afatet e paraburgimit Ilir Metës dhe Erion Veliajt ?](https://kohajone.com/kryesore/pse-u-pezullojne-afatet-e-paraburgimit-ilir-metes-dhe-erion-veliajt/) — *GDELT/kohajone.com*
-
-### Ireland (1)
-- [Spaniards vote in national election dominated by housing](https://www.rte.ie/news/2026/1129/1601031-spain-votes-election/) — *GDELT/rte.ie*
-
-### Spain (1)
-- [La oposición denuncia medio centenar de muertos por bombardeos internos de Birmania](https://www.lavanguardia.com/internacional/20261129/11696185/oposicion-denuncia-medio-centenar-muertos-bombardeos-internos-birmania.html) — *GDELT/lavanguardia.com*
+- [Brazil legend Neymar passes 500 career goals](https://www.bbc.co.uk/sport/football/articles/ckge35g3945yo?at_medium=RSS&at_campaign=rss) — *BBC World*
 
 ---
 *No LLM key set — this is the free grouped digest. Set `ANTHROPIC_API_KEY` for a synthesized brief.*
