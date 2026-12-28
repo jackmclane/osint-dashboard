@@ -1,6 +1,11 @@
-# Daily Brief — 2026-12-27 12:52 UTC
+# Daily Brief — 2026-12-28 15:55 UTC
 
 ## ⚠️ Signals to watch
+- **📈 'geopolitics' spike: 6 items in 6h (was 2)** — 6 events tagged 'geopolitics' in the last 6h vs 2 in the prior 6h.
+- **📈 'maritime' spike: 10 items in 6h (was 0)** — 10 events tagged 'maritime' in the last 6h vs 0 in the prior 6h.
+- **📈 'conflict' spike: 19 items in 6h (was 1)** — 19 events tagged 'conflict' in the last 6h vs 1 in the prior 6h.
+- **📈 'policy' spike: 5 items in 6h (was 0)** — 5 events tagged 'policy' in the last 6h vs 0 in the prior 6h.
+- **📈 'conflict' spike: 4 items in 6h (was 1)** — 4 events tagged 'conflict' in the last 6h vs 1 in the prior 6h.
 - **📈 'geopolitics' spike: 5 items in 6h (was 1)** — 5 events tagged 'geopolitics' in the last 6h vs 1 in the prior 6h.
 - **📈 'maritime' spike: 40 items in 6h (was 0)** — 40 events tagged 'maritime' in the last 6h vs 0 in the prior 6h.
 - **▼ 19pt swing: Will Trump try or think about Selling Alaska to Russia before his term ends?** — Manifold: 54% → 36% over ~24h
@@ -11,103 +16,63 @@
 - **▼ 15pt swing: Will China's frontier AI lag the US by more than 6.5 months at the end of 2027?** — Manifold: 70% → 55% over ~24h
 - **▼ 12pt swing: Will "Avengers: Secret Wars" release in 2027?** — Manifold: 56% → 44% over ~24h
 - **▼ 11pt swing: Will at least 100 Britons be killed in armed conflict with Russia before 2030?** — Manifold: 46% → 34% over ~24h
-- **📈 'maritime' spike: 5 items in 6h (was 1)** — 5 events tagged 'maritime' in the last 6h vs 1 in the prior 6h.
-- **📈 'geopolitics' spike: 5 items in 6h (was 2)** — 5 events tagged 'geopolitics' in the last 6h vs 2 in the prior 6h.
-- **📈 'maritime' spike: 4 items in 6h (was 1)** — 4 events tagged 'maritime' in the last 6h vs 1 in the prior 6h.
-- **📈 'conflict' spike: 4 items in 6h (was 1)** — 4 events tagged 'conflict' in the last 6h vs 1 in the prior 6h.
-- **▼ 22pt swing: MERS case detected outside China before 2027** — Manifold: 48% → 26% over ~24h
 
 ## By region
-### Unsorted (56)
-- [Will Trent McDuffie win the 2026 NFL Defensive Player of the Year award for the 2026-27 NFL season?](https://polymarket.com/market/will-trent-mcduffie-win-the-2026-nfl-defensive-player-of-the-year-award-for-the-2026-27-nfl-season-20260716005216727) — *Market/Polymarket*
-- [Will Derek Stingley Jr. win the 2026 NFL Defensive Player of the Year award for the 2026-27 NFL season?](https://polymarket.com/market/will-derek-stingley-jrpt-win-the-2026-nfl-defensive-player-of-the-year-award-for-the-2026-27-nfl-season-20260716005216722) — *Market/Polymarket*
-- [Will Jonah Coleman win the 2026 NFL Offensive Rookie of the Year award for the 2026-27 NFL season?](https://polymarket.com/market/will-jonah-coleman-win-the-2026-nfl-offensive-rookie-of-the-year-award-for-the-2026-27-nfl-season-20260716005217967) — *Market/Polymarket*
-- [Federal judge deems Trump’s ICC sanctions violate free speech - Digital Watch Observatory](https://news.google.com/rss/articles/CBMiekFVX3lxTE11SmJmS2tpNkl2VEtiSVZMNzJQa0xfSHpMTjRkbV9yYzBpLUp5N1hENVRJS2F2UWdqMFhnS1E2eVp5RzAzRVgyaEVLYTFqWEpsUjBVZEZhYnhSUjBSX0tZUGFieUtybnJuTTE4UzJUNXlCNlAyMTNTT1RB?oc=5) — *Reuters World (via Google News)*
-- [Rail passengers urged to avoid Sunday travel across northern England and to Scotland](https://www.theguardian.com/uk-news/2026/dec/27/rail-passengers-avoid-travel-northern-england-scotland) — *The Guardian World*
-- [Belarusian Santa Claus rides a tank at Stalin Line - Euronews.com](https://news.google.com/rss/articles/CBMisgFBVV95cUxQRGNEc1JtOFdGbmNfcTRNY3N6WVJuZUp6T01oRnFnV3FTcjZvWjFFVDgtd0J2clAzaEJJeVVUbTZHTXNud3BLRHlCZ3kxUUdaZ0ZmX3oyOS10TWtLLWs0ajdrQ1RQWG80VnYxVk9xZlVyNGxoeDZZVi1naE80UUJYNGZxQWFvaV9OUGhDNjVZejlTZkk3NzNwUDN3VEVpSnFWSTdqdlJBTGV6Z284M2FuZ3FB?oc=5) — *Reuters World (via Google News)*
-- [Trabzonspor and Salah: Can the team and its city harness his star power?](https://www.aljazeera.com/sports/2026/12/27/mohamed-salah-trabzonspor-turkiye-star-power-lasting-gains?traffic_source=rss) — *Al Jazeera*
-- [Why Does the SAF Blame Every Neighbors Except Egypt? - horn review](https://news.google.com/rss/articles/CBMijwFBVV95cUxNdUtjU1BSSmJCSUdhRGRXX2hneGxFNWVsVFcxemNKemg1S3hBZl9rNFJQZWJtSGVBa3VUVExVcnpLSUFsNUc3cDJ0M2ZMUVlleW55LThYYkEtdk5XYjdQSWpEMUF5UTl6bk9rd2JnWExuS29qVUZXMjZBczJSMFJoQWxTMmF4MWJ2Z19QaDNuMA?oc=5) — *Reuters World (via Google News)*
+### Unsorted (88)
+- [Will Newcomb’s Demon win the 2027 Small Wars Journal × ExpertTheory Strategy Wargame Competition?](https://manifold.markets/xixi/will-newcombs-demon-win-the-2027-sm) — *Market/Manifold*
+- [Will Facundo Manes win the 2027 Argentina presidential election?](https://polymarket.com/market/will-facundo-manes-win-the-2027-argentina-presidential-election) — *Market/Polymarket*
+- [Why has the US struck Cuba and what do we know so far?](https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss) — *BBC World*
+- [Why this military couple chose East Tennessee to build a family homestead | Exclusive - Knoxville News Sentinel](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPaW5zMGlGZmhhZlZ1cGVoUHV1QzhxQjJ5OEZVMjRlWXZIMHlVM3BQa1Y2dHE3ZU9pVEZtdlpLZkVMa1hiNkpVMnlXYmdpbDlsRUlqZnkwTWgyTWVrQVV4UWJ4bXZXZ3ZvQjVmMlFjNzBpekoyeW5ic2RKcFVwMGxPelBCbG05QmVNOHJYZkJqSlkxTjlyaV9nRzhzQmN0R3NVbGVCc1hDa0JBWmxjcFdtV05mU3dCeC03MXhTY241RUFDWU5GYmhHbTZhZXMwTVAz?oc=5) — *Reuters World (via Google News)*
+- [How behavioral AI is moving security from reaction to prediction - Security Journal Americas](https://news.google.com/rss/articles/CBMia0FVX3lxTE5XMGI3OFQ1bDdYbnlUeEVLdTBfNW5lQ2FfVGtFRTFuMkgtRnVIQ1o4eTR0ZkJhYlVrTUx5LTJoVWg3NGF2bHc5c0E0Rkh4TDZkWWk0S2RCWk1pVkZ0X1M2b25NOHpMRXVlSVMw?oc=5) — *Reuters World (via Google News)*
+- [Labour MP urges quick rollout of employment schemes for young disabled people](https://www.theguardian.com/society/2026/dec/28/labour-mp-marie-tidball-employment-young-disabled-people-milburn-report) — *The Guardian World*
+- [Military Service Members on a Budget: 5 Used SUVs Under $5,000 That Can Handle a PCS Move - Military.com](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPUHktRGhHQTJGRlRtdTg5cmRjMGZnZ2ZYQ1VyQ2k3UFFNSUtkdEVSOHdMbFJqOGJLZUtzWWpLUTg5SENHQ0lkWnJYY3JyWk1tODMxaUJUTjU2S3FjNVhsQmhqUllJY3RDWkh4czZ4X2FDTWNWUWU3THh2OHpRMW1zUVdxRGxJckFWd09B?oc=5) — *Reuters World (via Google News)*
+- [18 States Pitch Sites for Pentagon's 'Next Great American Base,' the First New Base in 40 Years - Military.com](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNQUlKRzdSdVp5eVJTX0wxU2J6bWxXVnNBZkNtQ1kybUZmQmhqc0RIYmc4R3Jmb0pLR2lkY1AyTnVwT1M3YkxoYm5aNS1weHU2YVhOS2E3MlIxYW5JbDRobDV5ZGRSN0RUbFpUVllQeWg0MjdhclQyRFN0TURXUG5fc3Nic3Z5S2JWZ1V1MG9kenFrdTctdkpjSnQ2b0JwQ2hGWEo3c3p6T3M?oc=5) — *Reuters World (via Google News)*
 
-### Middle East (27)
-- [Iran prioritises military spending as war squeezes finances - WTVB](https://news.google.com/rss/articles/CBMilAFBVV95cUxPTEljY3RCcVI1cldxZG5CNU9wbmVCbnVyaWpfM1pwTzYwS00zeG1tMEpzRlZSYmZlUDVBbGlHTXB2T0RrWmJLbGlDVWN3YnN4OHFGWEltaFdxMHRURHJscXExWHRfZ0ptQzB3UzZIRWtvYUttTTFwX2dKeTlnT2NyN0wzWDU2VjFWbUlpNlc5ZnVzakJp?oc=5) — *Reuters World (via Google News)*
-- [Israel pounds Lebanon’s Bekaa after killing top Hezbollah commander](https://www.aljazeera.com/news/2026/12/27/israel-pounds-lebanons-bekaa-after-killing-top-hezbollah-commander?traffic_source=rss) — *Al Jazeera*
-- [Israel launches wave of attacks on eastern Lebanon’s Bekaa Valley](https://www.aljazeera.com/video/newsfeed/2026/12/27/israel-launches-wave-of-attacks-on-eastern-lebanons-bekaa-valley?traffic_source=rss) — *Al Jazeera*
-- [‘You think things can’t get worse’: Iran’s civilians endure tumultuous year](https://www.aljazeera.com/news/2026/12/27/you-think-things-cant-get-worse-irans-civilians-endure-tumultuous-year?traffic_source=rss) — *Al Jazeera*
-- [Iran puts military expansion at heart of budget as economy falters - Iran International](https://news.google.com/rss/articles/CBMiUkFVX3lxTE91T01KNmE1Vmpsc19jLXR6TVJRS0lQYVpUSFVrM1lUd0lsdnpBX1I3cWpNc0ZlZjBLMDJKOWl0LWFtY2g5ZGN3TEV0YU9tMWNWNWc?oc=5) — *Reuters World (via Google News)*
-- [Gaza doctor Abu Safia completes two years in Israeli detention: All to know](https://www.aljazeera.com/news/2026/12/27/gaza-doctor-abu-safia-completes-two-years-in-israeli-detention-all-to-know?traffic_source=rss) — *Al Jazeera*
-- [Day after killing Hezbollah military chief, IDF carries out wave of strikes in east Lebanon - The Times of Israel](https://news.google.com/rss/articles/CBMivgFBVV95cUxQOWFKcTBJZ01oN3BRME5WSklTN0tRdnJ6dmozQUhBcVM1b0xRVmFSQm9nZ1FYbHVrZzBQX2FCZUlWRXZaaFJMWmxPX2dXOUNfbkU5a2RFNlZ0UnZYOWNuU0t2V2xxNHZJbmU0VTd6OERYbjJ2ZjFtX1htdXNLM1IxUE50VXZtTjMtM3NtWDdkX1IwY29kbEVXYXlNUkE1VTUzREx1aTkxRUE1dU1DajVTcFM5V3VpQXpKTmRBckhR0gHDAUFVX3lxTE5ZZHlPdUw2RktJTlcxbHdNUGRLY0NKR0lQWldOSHBoU1dBTWVDeER5RGJTS1VaOUJRSlJvN1loMmtvNnFKOU92RzVoRk96MW9hUTBiWHIxald2UXFqcTQ0aTZsdVVMeTJ3ZGJTTGRhLXo4Wjl2Sno4QkZCN2tlc2plUUF6RC0wUHRBY0F1QTlSWVpMMjVnRU9ZNjl1U2RvTEpsU3N6dWh0aGd3WlJrbEp6NDc2dzhETl9CTG1fY3dWZWhVMA?oc=5) — *Reuters World (via Google News)*
-- [Beyond the buffer zone: Israel's strategy behind the killing of Hezbollah's military chief - Ynetnews](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5zUWtMZlp2TzAwblE0UUkzWGRQZS1UdDRxVWkxS2N5cV9aSzl1LUF3LVRidVhsUDl1elM0RG1YbnduRE40YWVEYk82OThVY25YRG0ybVJR?oc=5) — *Reuters World (via Google News)*
+### Indo-Pacific (12)
+- [China Military University Seeks Nvidia RTX 4090 - CASRAI](https://news.google.com/rss/articles/CBMifkFVX3lxTE9LenpNTjV4bERKVGtWVDBGZ20zNGJheUJPZFRKWmYtSV9ZUDl3SVVxSmtrTlcydDVOdTBJQXpHVFU2ei1XWGc3dVloa1lhVncwandQVDZWaFlacXdteG9zZzhZcTl5WGY4TnBVRjRjdDFWanNET3JkMWF0d25VUQ?oc=5) — *Reuters World (via Google News)*
+- [More US coking coal will not solve India’s steel energy security challenge - Institute for Energy Economics and Financial Analysis (IEEFA)](https://news.google.com/rss/articles/CBMiowFBVV95cUxPYkNrTHJCZllncEhKMG9KS3lwTzcwLWVQdFBlVXNwaW9aa01uUkhHTE1CM2UxMVZraXlWQVdOcjZBZGdndFdyek84TjNjaFgyUWN6R2w5TkptNVZXZlFtbUF3QkMwaXktVl83RFVQTDY1T1huOEJCRDFXTTBOQS13SkN4RjVDWndsaVMyMEVUWW1zQTVmOEN6ZWxKdzlEM2l5WUxn?oc=5) — *Reuters World (via Google News)*
+- [Poll: Americans' support for U.S. involvement in China-Taiwan conflict has dropped - NPR](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOLUZKN0o1ckY2TEIwNVV2V2FUZFBFWHVWZnd3SG1Ob2NGQXNzWFVEZ2NnRG5zWXFXR2p6a3VGSmQ2UllucHdYNGFyNHZnMGNpVWdCMnVOMTBjTzF0VTFSQjFoSUYxQnl0a0o5aEI3TDdOVmVmY2tkbERXZnlNMmx1VWZZRTRYQXVJd2hHd0laLThDX1A4RF9iMUtCOEFmTW5lV3hlMXVCc1ROZTNGaUdsaHo0bzN3VlowWUlaQmhaUi1Gdw?oc=5) — *Reuters World (via Google News)*
+- [Extreme snowfall kills at least nine in Kashmir region](https://www.theguardian.com/world/2026/dec/28/extreme-snowfall-deaths-kashmir-india-japan) — *The Guardian World*
+- [Trade topping on a turbulent year marked  by US tariff threats , anti - India rhetoric](https://www.dailyexcelsior.com/trade-topping-on-a-turbulent-year-marked-by-us-tariff-threats-anti-india-rhetoric/) — *GDELT/dailyexcelsior.com*
+- [Taiwan rejects ‘erroneous remarks’ after Trump calls it part of China](https://www.aljazeera.com/news/2026/12/28/taiwan-rejects-erroneous-remarks-after-trump-post-calls-it-part-of-china?traffic_source=rss) — *Al Jazeera*
+- [Trump says he will not sign bill that puts tight limits on AI chip exports](https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss) — *BBC World*
+- [Ousted prime minister Sheikh Hasina denied entry into Bangladesh](https://www.theguardian.com/world/2026/dec/28/ousted-prime-minister-sheikh-hasina-denied-entry-into-bangladesh) — *The Guardian World*
 
-### Europe (5)
-- [Will the United States conduct a military strike against Russia before 2029?](https://manifold.markets/DudleyDOODOO/will-the-united-states-conduct-a-mi-RzLqtAcpgC) — *Market/Manifold*
-- [Belarus Puts Security Forces on High Alert and Deploys Troops Near Ukraine - UNITED24 Media](https://news.google.com/rss/articles/CBMivgFBVV95cUxObHR6QWp0OF9pQzdjam1ZLWtVa2hfdDlmQVpXMDVNeTJXaWxFVWFIQUpXSTk3X3VEbjZjaEhXZVlSbUxUNmhmV0pCY3JvdDRlMk1Qa19mWF9kREhnWUQyeXdOaHFKVkZaNXBpY3RNMk1MWGZXd0UwaEhlYVlTTHMwanpGMjhncDFFWVdaSFRZTDBGRklHbTZDeW9ZazlYQjhyY3duMVdhemhpWFMxcnM0Q1h6Rm5yR3RwTng4Q05B?oc=5) — *Reuters World (via Google News)*
-- [US moves military refuelling aircraft to Florida, closer to Cuba - commonspace.eu](https://news.google.com/rss/articles/CBMikwFBVV95cUxQQkxyMkliMzk4SENrTXRpTWpjeWRIM3hpYzRUT1JJS1drQlpFS3kxQnE3bGJ0OUN5aFFydUtHZlRpSlNVemtqbW5NMmJET1FpdndpYmpOOHpycDVmWkc5NGlueHBFalYzZlhRSFVPSUw3ZWpJV212Q0ZvTTRkMUQ5dFlWUXZpTFQ3MnBvVnh6MHdZSDQ?oc=5) — *Reuters World (via Google News)*
-- [Russia Is Unlikely To Dare An Open Military Attack On NATO Countries — Rutte - uatv.ua](https://news.google.com/rss/articles/CBMimgFBVV95cUxNM2NoZ2pOb1d4SUIwWEJ6RFp3c3VXcGMyYmFiaXpXTDFfX1NMeXBPVlFpTlVwZDBpMHBJQ3RKMUp4N29JZmpkSzNtNDdQUnp1bGZpWWZJb0lpLUJla1lyZl8xU0xHTk9aM1ZoUzhiaUdjdnhDTDBhX2ZOLW5qM0g1YXVCaVJYd1NKWnZ4SmJsSXNVRnJMdnJULVd3?oc=5) — *Reuters World (via Google News)*
-- [Pig farrowing crates to be phased out in EU after outcry over animals in cages](https://www.theguardian.com/world/2026/dec/27/pig-farrowing-crates-phased-out-eu-legislation-animals-hens-cages) — *The Guardian World*
+### Middle East (5)
+- [Iran Slams US Military Aggression Against Cuba as Havana Vows Resistance - WANA News Agency](https://news.google.com/rss/articles/CBMilwFBVV95cUxNS2NyMXdfdHBJN3h5TktlRFk5eGRoWjNsbkdPZ0pxdHBERlVWTWtiMXlaRFlFQ2FMZnYtRXFHMDljRHl3TE50R3hMNUctSjlmWTkzZzdHSFdSNWpBNHA1YXFneW9QZnpuZW1QN1M2TU1DZEhpdmc0WHZpcXZ4MllJRTJsdGhNMVVsZmZ4U1pnZkZ5TjBiYXBN?oc=5) — *Reuters World (via Google News)*
+- [IDF at Odds With Defense Minister Lieberman Over Push for Israel Missile Force - Haaretz](https://news.google.com/rss/articles/CBMipAJBVV95cUxNWHcwSFMwbnVORkVkMF80TU5CMV9FdWhKUFR3MHA1bGxHVVQtNHJpRUdweS01a0ozWk1nbXhRNk5xNXNLRTd3b0J6S1JVblFtOExKbUl0VEZSOHlnam9QRl94T2dOY2xYNGg1VENBcU1fNU9GQmx4WWJORzRheTNrV3l0T2xMWVdWV2p5cU94RW92ZGVnNUczVjRRbEZvX3JtRDE0UlhwOU51ZTkxMy10T21XV2FiYjV0MGJnY19lci1jNjA1YkU0WnVMYVgtQ1J3UXJfUktBTFRwcjRtZTVHSkwyQnMzNEcyaWZNQnJ2enZIUE81WllvSzJSaTNRbU9OM0pFTnF6VldRVWxwZ0VOUEFzYzJNV1dnb05ZZ2lnTE5zWXFV?oc=5) — *Reuters World (via Google News)*
+- [Iran strongly condemns US ‘military aggression’ against Cuba - Anadolu Ajansı](https://news.google.com/rss/articles/CBMipgFBVV95cUxPRnBqOFc5MUpfSWlOakhhTGwxdlY2UjlaVlFPU3lYY3dGVFNhUTZwcDVIRER1bjczYnJPVE1nTlNWR3hnT0dUcng5Z2o5SUotSHNxVlNTMUlDZm1qcHJmdDY1MzdENDY1RFhHck5Vbk9qTWRpUlZZQU82elp1VENGTUxHa3Q3TDlEVk1kdF9yazQ1NTZwV3hxRnN2bGJld1RxVDNDY2h3?oc=5) — *Reuters World (via Google News)*
+- [Israeli air strike interrupts live report in eastern Lebanon](https://www.aljazeera.com/video/newsfeed/2026/12/28/israeli-air-strike-interrupts-live-report-in-eastern-lebanon?traffic_source=rss) — *Al Jazeera*
+- [Monday briefing: ‘It doesn’t feel like a ceasefire’ – the reality of daily life in Gaza](https://www.theguardian.com/world/2026/dec/28/monday-briefing-it-doesnt-feel-like-a-ceasefire-the-reality-of-daily-life-in-gaza) — *The Guardian World*
 
 ### Africa (5)
-- [Nurse survives DR Congo clinic attack as Ebola cases soar](https://www.aljazeera.com/video/newsfeed/2026/12/27/nurse-survives-dr-congo-clinic-attack-as-ebola-cases-soar?traffic_source=rss) — *Al Jazeera*
-- [Statement by the United Nations Resident and Humanitarian Coordinator in Sudan, Denise Brown, on escalation of conflict in Gedaref - ReliefWeb](https://news.google.com/rss/articles/CBMi3AFBVV95cUxPQVgtSDU5b1V2RmkxODNpX2YwWWVIQ21aR1pwTElDTEtmazdIck9Ic0xjOTFpR1F4SDZ0YWplc05WeXZoOVA2TzBaNGwwQWFtMC1oUmpHZ2RiZVI0ZGNfeVRsczNDSElWSmIwbS05dlNzUW00YVdza1BfU3BWQ3JNWDdpTlljbS1xNW5wYldDMEdaUmdKclBjdFlSREdUdk9fYjdnZmxxWjBOWHU4X2E4bGt6YUhZd2NadDJtOEhEMmJiWVUwaDhVTVN3ZXQzS1pUbWdDSjdiQ0otTURU?oc=5) — *Reuters World (via Google News)*
-- [Ethiopia’s Strategy of Restraint and SAF’s Despair - horn review](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNWm5fVFZVcFJRVUliUll6TWZfazljYldLZkpVRlA1aVljOTVNUE9ELUl6dmRXa2F4REdxR3NrM1RwV2tRdFRJd0FMalB1U1pRT2h3S0RkbUxLRHg2TjNxRnI0aHNiY1ZGQnMtaldrdW1sZmFZUFZNY3JGeUNnMnFqOS05bHBoZlRMbERV?oc=5) — *Reuters World (via Google News)*
-- [Crowd crushes at Christmas charity events kill dozens in Nigeria](https://www.aljazeera.com/video/newsfeed/2026/12/27/crowd-crushes-at-christmas-charity-events-kill-dozens-in-nigeria?traffic_source=rss) — *Al Jazeera*
-- [Thousands flee Sudan’s Gallabat as army, RSF battle near Ethiopia border](https://www.aljazeera.com/news/2026/12/27/thousands-flee-sudans-gallabat-as-army-rsf-battle-near-ethiopia-border?traffic_source=rss) — *Al Jazeera*
+- [DR Congo Ebola outbreak becomes second - deadliest on record](http://www.phoenixherald.com/news/279526782/dr-congo-ebola-outbreak-becomes-second-deadliest-on-record) — *GDELT/phoenixherald.com*
+- [DR Congo Ebola outbreak becomes second - deadliest on record](http://www.utahindependent.com/news/279526782/dr-congo-ebola-outbreak-becomes-second-deadliest-on-record) — *GDELT/utahindependent.com*
+- [DR Congo Ebola outbreak becomes second - deadliest on record](http://www.srilankasource.com/news/279526782/dr-congo-ebola-outbreak-becomes-second-deadliest-on-record) — *GDELT/srilankasource.com*
+- [DR Congo Ebola outbreak becomes second - deadliest on record](http://www.saltlakecitysun.com/news/279526782/dr-congo-ebola-outbreak-becomes-second-deadliest-on-record) — *GDELT/saltlakecitysun.com*
+- [Sudan recalls ambassador to Ethiopia as border tensions escalate](https://www.aljazeera.com/video/newsfeed/2026/12/28/sudan-recalls-ambassador-to-ethiopia-as-border-tensions-escalate?traffic_source=rss) — *Al Jazeera*
 
-### China (5)
-- [古巴国家主席 ： 古巴不会投降](https://baijiahao.baidu.com/s?id=1885700167552886951) — *GDELT/baijiahao.baidu.com*
-- [特多因美古局势紧张从古巴撤走外交人员 ， 古巴指责其屈从美国](https://original.ifeng.com/c/8zC40yTd4wz) — *GDELT/original.ifeng.com*
-- [2028蓝营推谁出来选 ？ 台网红断言 ： 不是卢秀燕就是侯友宜](https://news.ifeng.com/c/8zByAaZZeHi) — *GDELT/news.ifeng.com*
-- [刘建国喊中草药改名  台草药 ， 李明贤酸 ： 就职典礼背板用的是什么字 _ 凤凰网](https://news.ifeng.com/c/8zC32Lcp5mh) — *GDELT/news.ifeng.com*
-- [曝带头嘘卢秀燕的是何欣纯助理 ， 詹为元呛 ： 可以带人去嘘赖清德吗](https://news.ifeng.com/c/8zBwWqoZZKw) — *GDELT/news.ifeng.com*
+### Europe (4)
+- [Italy Set to Approve Ukraine Aid Decree, May Hold off Military Supplies - U.S. News & World Report](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQVmxEa185NFExOG92aW96YUFaYW01RlhLQnRRVlJReDNiSE00WEJDdGVmclZubEI5NTFKWUVBRVY1ZWhON2pOQjc3VE5PeExMcUlSb3RUYlJaLTNvY0dhUXJnaHNGMkx3elJDY1lDa0ZsYTN4cFVBenBKYm1FQU9FWlFCLTQ2ZVpWWUhZaHRoRjJHZkU3NWY1dTdmWk5VUGVDNEotblhNbUtBbUdyTmxHNXQ5TmctMEpXZm5uYkFxbDlLdw?oc=5) — *Reuters World (via Google News)*
+- [EU firms hit by cyberattacks face growing scrutiny of security and response - MLex](https://news.google.com/rss/articles/CBMi2AFBVV95cUxOR1pLRE11WUhVWUIzWTJFb1ltZ0xVenhJOW8xOTY0VjlTS3E2TXF2RXZWcDJRakItcTA5R2YwYnRKZzR2WkdXOG9TLU5xY040N2I5NFhsc0UtUFVmMVZsQ2w3TUREcDZVTEZMQ0N2RzRBVGJDRDhNYjFuSUt6dS1jYW1oZWF3UnZDa1ZxRnVqa3kzQmFaa1U4VF94bkFtRUpiX0xSOEt5SFlzQ3lhbHBwQ3lRNk5SNUFULXdxNGhreXE1ZGo5dHNDR0E0TEg3QWh6UTNiR2ZSQTLSAVpBVV95cUxNNEptbi1jUDEtbzE0THhINXlqRWJFVF9jY2xBWExTc0VSd05lQnlFeDVHN1F3bktXTloybHNrN1NxOGdCcm1tckstOTkxYnBlYjR0R0ZEaGJrWmc?oc=5) — *Reuters World (via Google News)*
+- [Ukraine’s Medics Are Innovating on the Battlefield While U.S. Military Medicine Is Missing in Action - War on the Rocks](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQbFAzeDltZ0VhdTE3VDExancxTWVxeENfcTItZWh5eWhGcDZVRkNhU3c2bTBlbXZienVZUW9GdUxsMGtlOVl4ODkwU1dPTmJsYzRabzh2Mi1ESDQ2WTVrRHllamFZd21KWnAzNnFwVF9pazZBM1FRMGR5cW0ydmdPT1VYX3FMcU41T3BIaEMtVWZmRXJXQmppRTVvVUh4QUZEYjMya2NncmNiYTBCMS1iSHVoamZLSzI0ZlpxdDRWS3piMDg?oc=5) — *Reuters World (via Google News)*
+- [Ukraine’s Military Broke Records in 2026. Russia Felt It From the Arctic Circle to the Shores of Libya - UNITED24 Media](https://news.google.com/rss/articles/CBMi4AFBVV95cUxPYllJTXdCSG1TTjVKM01wUzhDTVk2RExhWFh5X0R3aUtrX0xpY3UzR2JuNzZqb1NxazFYSXN3OHhHcVlpNng2Qkk4X2FmOFVmODhoQlBIektDTE02dG0wOHJhbFhKNDhaTFpOVUJ3UFBCNDBWR25FSm51Wmlfd210SEFILTMyQTdzWHRnU2hxR3JBbmRjbDl0SUZDNURZSm42VER3U3dfN2g0TGpDV2E5bjg4bDRxLW1VbDRLdlNid1pCaVlqenBwUS1rMmZjcUdBcF9tVy1nUEN1ckxRdC1qUA?oc=5) — *Reuters World (via Google News)*
 
-### Indo-Pacific (4)
-- [Indian cricket star Kohli slams ‘frightening’ fans and calls for privacy](https://www.aljazeera.com/sports/2026/12/27/indian-cricket-star-kohli-slams-frightening-fans-and-calls-for-privacy?traffic_source=rss) — *Al Jazeera*
-- [Opinion | Chinese car ban is US protectionism disguised as national security - South China Morning Post](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOdnBTbkRnWG5EVkZqMlBtdGJNZ1BFVFFCTjYtUnVPaW5nYnVrbm5qQ3BFT1pCS0c0UzdoSGVHbFZudENGcS1ZZGpIVUx4bUpScGE0RFl5Q0U1bDFHYTZZX2pmTVlYSy1Yblg4cmR1cFlRQjFVMW9iZVpfY3VfclFEQ0JsNEhQVWt0cC0yZnhnWUVUWU14cHEtSm1GSkhCZVF5b1BFck5NWVphcEJSWDdndmtzTWJjaGJBa2xJ0gG7AUFVX3lxTE12TUt2R0tQOUNZUG9zYUY5MUxrVEw0RFJ3MnJxTDNzTFE5ZUtsY2piY0xsdGJjaGtvZlJ1U1Y2NFd5ZzNTbTloMXlRbENLZlJIN3h0NlprVzZOSmZCbUFZTVBtLWpoVThCWmNHSWhqYXdhanVxMkRTSmx2MFQ3aF9zbHVTNUVFcHNhUHcySXl4NER0TWNtSXNvU1FYWFB1RjhVbjZNLWdMZGpsR2lPbmFXZ1duMDVwbFgzUjg?oc=5) — *Reuters World (via Google News)*
-- [Why Sheikh Hasina wants to return to Bangladesh despite a death sentence](https://www.aljazeera.com/news/2026/12/27/why-sheikh-hasina-wants-to-return-to-bangladesh-despite-a-death-sentence?traffic_source=rss) — *Al Jazeera*
-- [Bangladesh’s ousted PM Sheikh Hasina faces ‘immediate’ arrest if she returns Monday, prosecutor warns](https://www.theguardian.com/world/2026/dec/27/bangladesh-sheikh-hasina-return-immediate-arrest-prosecutor) — *The Guardian World*
+### Turkey (2)
+- [Katarda 2026 yılı İran  ın saldırıları , Hürmüz Boğazı krizi ve arabuluculuk girişimleriyle geçti](https://www.aa.com.tr/tr/dunya/katarda-2026-yili-iranin-saldirilari-hurmuz-bogazi-krizi-ve-arabuluculuk-girisimleriyle-gecti/4173054) — *GDELT/aa.com.tr*
+- [2026  ya İsrailin Gazzedeki soykırımı , ABD / İsrail - İran Savaşı , çatışmalar ve gerilimler damgasını vurdu](https://www.aa.com.tr/tr/dunya/2026ya-israilin-gazze-deki-soykirimi-abd-israil-iran-savasi-catismalar-ve-gerilimler-damgasini-vurdu/4173013) — *GDELT/aa.com.tr*
 
-### United States (3)
-- [Dominican Republic Says It Seized Diesel Fuel Headed For Cuba](https://gcaptain.com/dominican-republic-says-it-seized-diesel-fuel-headed-for-cuba/) — *GDELT/gcaptain.com*
-- [US bolsters military presence near Cuba as Trump weighs possible military action](http://www.haitisun.com/news/279527135/us-bolsters-military-presence-near-cuba-as-trump-weighs-possible-military-action) — *GDELT/haitisun.com*
-- [Dominican Republic seizes 70 , 000 gallons of diesel from ship headed to Cuba](https://www.times-news.com/news/dominican-republic-seizes-70-000-gallons-of-diesel-from-ship-headed-to-cuba/article_fb4641e8-3ee2-56ba-871a-fc5c54ceb25d.html) — *GDELT/times-news.com*
+### United States (1)
+- [RIGHT SPEAK : 131 Combat Clashes ( 17 Huliaipole , 13 Kostiantynivka , 10 Slavyansk ); BARF BAG ALERT : Putin Gushes Over Trust &  Chemistry  With Trump ; Putin Failing In UKR ; 2026 RU Territorial Gains Drop 86 %; Inside Network Helping Thousands Of...](http://www.rightspeak.net/2026/12/131-combat-clashes-17-huliaipole-13.html) — *GDELT/rightspeak.net*
 
-### United Arab Emirates (2)
-- [Two killed , 24 injured as missile debris falls on Riyadh after Houthi attack](https://tradearabia.com:443/News/491803/Two-killed-24-injured-as-missile-debris-falls-on-Riyadh-after-Houthi-attack) — *GDELT/tradearabia.com*
-- [Two killed , 24 injured as missile debris falls on Riyadh after Houthi attack](https://tradearabia.com:443/News/491803/Two-killed-24-injured-as-missile-debris-falls-on-Riyadh-after-Houthi-attack/MISC) — *GDELT/tradearabia.com*
+### Romania (1)
+- [OSCE a depășit blocajul privind conducerea organizației . Patru state vor asigura președinția până în 2030](https://www.promptmedia.ro/2026/12/osce-a-depasit-blocajul-privind-conducerea-organizatiei-patru-state-vor-asigura-presedintia-pana-in-2030/) — *GDELT/promptmedia.ro*
 
-### Russia (2)
-- [Коммунальная авария в Дудинке : причины и последствия](https://www.5-tv.ru/news/5101573/vmesto-prazdnika-borba-zavyzivanie-kak-dudinka-okazalas-vkommunalnoj-lovuske/) — *GDELT/5-tv.ru*
-- [В китайском зоопарке Ханчжоу родились близнецы - шимпанзе](https://news.mail.ru/society/73627625/) — *GDELT/news.mail.ru*
-
-### Mexico (2)
-- [Prepara Cuba respuesta ante posibles acciones militares](https://laopcion.com.mx/nacional/prepara-cuba-respuesta-ante-posibles-acciones-militares-20261226-536375.html) — *GDELT/laopcion.com.mx*
-- [Fuerzas Armadas citan a Castro : Cuba vencerá  una agresión  tras amenazas norteamericanas](https://www.meganoticias.mx/cdmx/noticia/fuerzas-armadas-citan-a-castro-cuba-vencer%C3%A1-una-agresi%C3%B3n-tras-amenazas-norteamericanas/801500) — *GDELT/meganoticias.mx*
-
-### Americas (1)
-- [Fire engulfs retirement home in Brazil, killing more than a dozen residents](https://www.aljazeera.com/video/newsfeed/2026/12/27/fire-engulfs-retirement-home-in-brazil-killing-more-than-a-dozen-residents?traffic_source=rss) — *Al Jazeera*
-
-### Indonesia (1)
-- [Gelombang Laut 2 , 5 Meter Ancam Perairan NTT hingga 30 Desember , Ini Daftar Wilayahnya](https://www.viva.co.id/berita/nasional/1953353-gelombang-laut-25-meter-ancam-perairan-ntt-hingga-30-desember-ini-daftar-wilayahnya) — *GDELT/viva.co.id*
-
-### Cuba (1)
-- [Cuban Leader Díaz - Canel Vows No Surrender Amid Heightened Tensions with U . S .](https://www.cubaheadlines.com/articles/349244) — *GDELT/cubaheadlines.com*
+### Bulgaria (1)
+- [Зеленски : За първи път извършихме удар на руска територия , използвайки само ракети собствено производство](https://manager.bg/%D1%81%D0%B2%D1%8F%D1%82/zelenski-za-parvi-pat-izvarshihme-udar-na-ruska-teritoria-izpolzvaiki-samo-raketi-sobstveno-proizvodstvo) — *GDELT/manager.bg*
 
 ### Italy (1)
-- [Incidente nautico in laguna a Venezia , muore un trentenne](https://www.repubblica.it/cronaca/2026/12/27/news/incidente_nautico_in_laguna_a_venezia_muore_un_trentenne-425827794/) — *GDELT/repubblica.it*
-
-### Argentina (1)
-- [Tensión por una posible invasión a Cuba : EE . UU . restringió los vuelos a Miami y reforzó su presencia militar en Florida](https://www.clarin.com/mundo/tension-inminente-invasion-cuba-eeuu-restringio-vuelos-miami-reforzo-presencia-militar-florida_0_6kqM0ot1sg.html) — *GDELT/clarin.com*
-
-### Ghana (1)
-- [Fire crews called after Royal Navy warship HMS Glasgow takes on water – Ghanamma . com](https://www.ghanamma.com/2026/12/27/fire-crews-called-after-royal-navy-warship-hms-glasgow-takes-on-water-23/) — *GDELT/ghanamma.com*
-
-### Lebanon (1)
-- [Gale warning issued for Clarence Strait](https://cedarnews.net/newstasks/1349831/gale-warning-issued-for-clarence-strait-6/) — *GDELT/cedarnews.net*
-
-### Taiwan (1)
-- [古巴總統矢言不向美國屈服 美古緊張情勢一次看 | 國際](https://www.cna.com.tw:443/news/aopl/202612270043.aspx) — *GDELT/cna.com.tw*
-
-### Singapore (1)
-- [美驻联合国代表称古巴  岌岌可危  美军机群向周边调动](https://www.zaobao.com.sg/news/world/story20261227-10209011) — *GDELT/zaobao.com.sg*
+- [Droni dallUcraina , la Moldova chiude temporaneamente lo spazio aereo • Imola Oggi](https://www.imolaoggi.it/2026/12/28/droni-da-ucraina-moldova/) — *GDELT/imolaoggi.it*
 
 ---
 *No LLM key set — this is the free grouped digest. Set `ANTHROPIC_API_KEY` for a synthesized brief.*
