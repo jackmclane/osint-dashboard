@@ -1,6 +1,11 @@
-# Daily Brief — 2026-12-30 13:52 UTC
+# Daily Brief — 2026-12-31 14:05 UTC
 
 ## ⚠️ Signals to watch
+- **▲ 20pt swing: Israel military action against Iraq by January 31, 2027?** — Polymarket: 12% → 32% over ~24h
+- **▲ 15pt swing: Will Russia launch 30+ missiles at Ukraine in one attack wave before the New Year truce?** — Manifold: 57% → 72% over ~24h
+- **📈 'policy' spike: 5 items in 6h (was 2)** — 5 events tagged 'policy' in the last 6h vs 2 in the prior 6h.
+- **▲ 15pt swing: Will Russia launch 30+ missiles at Ukraine in one attack wave before the New Year truce?** — Manifold: 57% → 72% over ~24h
+- **▲ 17pt swing: Israel military action against Iraq by January 31, 2027?** — Polymarket: 15% → 32% over ~24h
 - **📈 'maritime' spike: 81 items in 6h (was 2)** — 81 events tagged 'maritime' in the last 6h vs 2 in the prior 6h.
 - **📈 'conflict' spike: 28 items in 6h (was 2)** — 28 events tagged 'conflict' in the last 6h vs 2 in the prior 6h.
 - **▲ 41pt swing: US x Iran effective ceasefire continues through December 31, 2026?** — Polymarket: 52% → 92% over ~24h
@@ -11,193 +16,55 @@
 - **📈 'conflict' spike: 19 items in 6h (was 1)** — 19 events tagged 'conflict' in the last 6h vs 1 in the prior 6h.
 - **📈 'policy' spike: 5 items in 6h (was 0)** — 5 events tagged 'policy' in the last 6h vs 0 in the prior 6h.
 - **📈 'conflict' spike: 4 items in 6h (was 1)** — 4 events tagged 'conflict' in the last 6h vs 1 in the prior 6h.
-- **📈 'geopolitics' spike: 5 items in 6h (was 1)** — 5 events tagged 'geopolitics' in the last 6h vs 1 in the prior 6h.
-- **📈 'maritime' spike: 40 items in 6h (was 0)** — 40 events tagged 'maritime' in the last 6h vs 0 in the prior 6h.
-- **▼ 19pt swing: Will Trump try or think about Selling Alaska to Russia before his term ends?** — Manifold: 54% → 36% over ~24h
-- **📈 'maritime' spike: 4 items in 6h (was 0)** — 4 events tagged 'maritime' in the last 6h vs 0 in the prior 6h.
-- **▲ 11pt swing: If the Israeli invasion of Lebanon continues into 2027, will the Olympic Committee of Isra** — Manifold: 11% → 22% over ~24h
 
 ## By region
-### Unsorted (15)
-- [In 2026, everyone could block and no one could build](https://www.aljazeera.com/opinions/2026/12/30/in-2026-everyone-could-block-and-no-one-could-build?traffic_source=rss) — *Al Jazeera*
-- [Turkiye says Russian-made S-400 missile systems leave the country](https://www.aljazeera.com/news/2026/12/30/turkiye-says-russian-made-s-400-missile-systems-leave-the-country?traffic_source=rss) — *Al Jazeera*
-- [New U.S. Space Security Strategy Signals Readiness to Fight and Win Wars in Space - SpaceWatch.GLOBAL](https://news.google.com/rss/articles/CBMitgFBVV95cUxQZktMN1RoNGJrQWdnaW85SW1SQ1htbFpFOGRuTUQzc0tsNDU1Y000TlNOeE43amhZUFJtQVBrQlpGUzg1RkZVajhoejh5UGh0aXRuTDdsd1B6TTBwZmJNLWlPUmdGRjhJSGlSVl91SVBQeU0yWU5xamZqeTNUWlo1Y3pmbHhZN2RrcXZGRGU2RXVKSWl5U2NEMV9nRzJxeFplaW5mOUZhQzlfV1RzbFY0bHhtZVduUQ?oc=5) — *Reuters World (via Google News)*
-- [AI agents could be tasked with running disinformation drives, experts warn](https://www.theguardian.com/technology/2026/dec/30/ai-agents-artificial-intelligence-automated-disinformation) — *The Guardian World*
-- [В результате ночных ударов по Киеву ранены 4 человека , среди них 14 - летняя девушка](https://unn.ua/ru/news/v-rezultate-nochnikh-udarov-po-kievu-raneni-4-cheloveka-sredi-nikh-14-letnyaya-devushka) — *GDELT/unn.ua*
-- [Рубио поговорил с внуком Рауля Кастро после удара США - СМИ](https://unn.ua/ru/news/rubio-pogovoril-s-vnukom-raulya-kastro-posle-udara-ssha-smi) — *GDELT/unn.ua*
-- [US defends strikes on Cuba amid condemnation at UN Security Council - Nation Thailand](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1XbmMyaUQwRUgwMGExdTVwX2t5d25hUUVSVlhMc3dNR0F6OTZiZC15b2M4NHk1RFFZMU1pcVRVVWlxZFVWX1dxa3JQR0dxQ2UwdGpWdUZrSWdnRXowX0l3?oc=5) — *Reuters World (via Google News)*
-- [Thai army receives BTR-3CS command vehicle and 4×4 military truck - Janes Defence Intelligence](https://news.google.com/rss/articles/CBMizwFBVV95cUxNVWNEemhZMWNhclV3QWcwMnZXWGlpQW5EOVFnR2dfMDVsZUtwR0xiMUpjV091RFNmR2JTRlVUSWdwQnNEUC1BQ1ByLXBjdWJzbGlkODFKdDd3dmkyNS1kQS1obTVBTlgtdDl1WVdzWW9xUlVDTjlSUXU2YzRBZlZzMHhEZVFHblk2RWlBeUxmYmQwcHM4ODV1T2RqaVpzQXNNQl9OYlJRZ2tENHNwTUp2cjlacl9fdjdhR2lQN1ctY1FJN0dhSTl0WWZteXlnOGs?oc=5) — *Reuters World (via Google News)*
+### Unsorted (73)
+- [GitHub Rushes to Fix Flaw That Could Compromise CI/CD Workflows, Temporarily Disrupting Actions - The Hacker News](https://news.google.com/rss/articles/CBMigAFBVV95cUxPWlZNcXBSOVZCT0VwX29lcENfa2dQT2cwM19kU2JOQU5JTUtJa2wyVGEtRlk2U1g5cWViUm1pQkQ0c09jeXVNZVoxN0RTODh5U0c3QUphN1d6ZUpIX1lweUFVSWpyVnJRNHk4YWprYzFBWnYtdjh3Vk9fR3RmMkp5Yg?oc=5) — *Reuters World (via Google News)*
+- [Americans continue to protest against military strikes on Cuba - Newswav](https://news.google.com/rss/articles/CBMipgFBVV95cUxQVkxQeS1FTnFLWUxWa25ZYnJyQzVfWmJEY2ttaDM5aHMxZm5CdWx4WmhfWjJyUXBGUXE3SzYxRFlvZTdsMTJmcm51TnVEWjdzeHVIWUsxelJhdElrMzh6cllMNTBXUHdWR0RlaGtjb0c2TG9KdnNjNVRBT2kwUHI1dFFtM01xSjhQWUZhUGRWRG5ib0twa1k2c0o2cjZUQzBYaGdqcHZn?oc=5) — *Reuters World (via Google News)*
+- [Turkiye expects return to F-35 programme after removal of S-400s - Al Jazeera](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNdEpWdkl0MEtHSTR3YlhuMTdrUVhvQUpRdmZRZ0doaFEzY0k5U1ZTQ21QekFtUk5iTjE5MmY0ekloQVFsR2NpN1BjMVNiOUM5TGdUclJfQ084NVpOYXJaNzVMODU0Vk0ydG5lWlE3cW5Vdko2YzB5VVhFcTJEcHNPWUp3RHU2aGJsOERmbEFIb1R6Mzk4TzFSYmo3bnFXMDVpT2xoSXNvNFBld9IBrwFBVV95cUxNX254d1hKVjlKNDY0U0V4M1drLW85dmtqcnJOMmVYbGhxVHRUc2Zudi1uVGVyMG1HZ0szaGxYMk1nemwtamVySnl4b1Z4VGtQSkJOd19TVVkxelBxeVpLaUJZenh1QWtQSE5NXzUyWHdiTjR5YzVuOEVZMVcyZTFfb1VJZ3NkaTd3aHQ5WnVsSWVFamtNSjZsVVEyWXN6ODhsY3ZJMEpZckV6WGVaVUE4?oc=5) — *Reuters World (via Google News)*
+- [Mohamed Salah Avenue: Mayor defends call to rename street after footballer](https://www.aljazeera.com/sports/2026/12/31/mohamed-salah-street-trabzon-turkiye-football-super-lig?traffic_source=rss) — *Al Jazeera*
+- [Two dead, several injured in military aircraft crash in Ecuador - Free Press Kashmir](https://news.google.com/rss/articles/CBMipwFBVV95cUxPM2lHLVl5d2phZzVBVGZrNTlwT2d2U3d1Tkx0MGp5cmxXVlhzamtjQzNoeXVva012ZUxCN1BZblNsbktoSXpJRTk1VXdCeUIzSGFadk5YYUdLSDRIamFJV21faTdnYXdZYldQTGJMR0tEck1RNE9NV1h1UjJWeVUxdFkzQUF5OHJudVBaVEpQSUFRNW9TQ3dEd0s5RFRFRDdIaXVNQzhKSdIBrAFBVV95cUxQR2RtbElvSWNwRnZVbm5XZGQxWUtXU3ZBbkJKUzZveTBOX2dURGVESW52U01ZdmZYX2FISmlsX2w0WE0xQzhrQ0MtQlBVTXh1SDA5N29pUHNOTzhUSmZlaTNzQVlGSDZxVU16V1NzRmhxVmZLWTRsQURqMVB6MlhWT0ZaZUQ0RlNEcURxVVBVSG9ITHNuSEtPTThlRi1takYteUNVSGR4bHFhSjB4?oc=5) — *Reuters World (via Google News)*
+- [Man kills 9-year-old Roma girl in Hungary after alleged racist threats](https://www.aljazeera.com/news/2026/12/31/man-kills-9-year-old-roma-girl-in-hungary-after-alleged-racist-threats?traffic_source=rss) — *Al Jazeera*
+- [How military pay, personnel and benefits changed in 2026 - Maryland Matters](https://news.google.com/rss/articles/CBMimwFBVV95cUxNMHlCRHRqVXlLaHBpTTJyNW96aTl5X21rSWQtUjdfQksxa1pTUi1RUjMydkVBdUNsY0JsckYzb1RvSWJidWowTFZES05uMDBYd2o3MWtDQTMwaTJFZXNCUi1tSlJLeTNRSUlVVVdkbkYzeEdxTDROUkViVmNLRDhRdVdHRkxyR0U4bUhFUG1wYmk0QmI5dkVHazJ0OA?oc=5) — *Reuters World (via Google News)*
+- [Pope Leo urges US and Cuba to pursue peace following military strike - www.christiantoday.com](https://news.google.com/rss/articles/CBMipwFBVV95cUxQTDFUV2RjcHBiTHRMZ0JSX2VBUWFYNnVtTWRfdEZpTTFqQUUzYmZGMFBZc2xZLTRrZVkxS2pucjRlUnFJRTRQa284RlNrSFpPcDdZZEJfbE1TeFhEV2p0bFhocGxjVVdOX0VDZG9iNHJCNzg0MW9hLVZCM0RWaG5aLTg5RUVrZ0VFOWxoV2dJLW52THpjaGFXdG9rZnpKWWdHZDE2cFJJRQ?oc=5) — *Reuters World (via Google News)*
 
-### United States (14)
-- [Trump Hosts Shield Of The Americas Leaders In Florida](https://1440wgig.iheart.com/content/2026-12-29-trump-hosts-shield-of-the-americas-leaders-in-florida/) — *GDELT/1440wgig.iheart.com*
-- [At Miami Our Lady of Charity shrine , cheers for US strikes mix with fears for relatives in Cuba](https://www.ksat.com/news/politics/2026/12/30/at-miamis-our-lady-of-charity-shrine-cheers-for-us-strikes-mix-with-fears-for-relatives-in-cuba/) — *GDELT/ksat.com*
-- [Brocton revisits concerns with Fire Hall](https://www.observertoday.com/news/top-stories/2026/12/brocton-revisits-concerns-with-fire-hall/) — *GDELT/observertoday.com*
-- [Monster storms take aim at California with huge amounts of rain and snow possible](https://www.wemu.org/npr-national-news/2026-12-30/monster-storms-take-aim-at-california-with-huge-amounts-of-rain-and-snow-possible) — *GDELT/wemu.org*
-- [Trump Hosts Shield Of The Americas Leaders In Florida](https://590kqnt.iheart.com/content/2026-12-29-trump-hosts-shield-of-the-americas-leaders-in-florida/) — *GDELT/590kqnt.iheart.com*
-- [Trump Hosts Shield Of The Americas Leaders In Florida](https://newsradio967.iheart.com/content/2026-12-29-trump-hosts-shield-of-the-americas-leaders-in-florida/) — *GDELT/newsradio967.iheart.com*
-- [Weissman : Five fibs for 2027](https://www.timesargus.com/opinion/commentary/weissman-five-fibs-for-2027/article_30dafc50-ff43-5294-bce0-efdaadabb546.html) — *GDELT/timesargus.com*
-- [Monster storms take aim at California with huge amounts of rain and snow possible](https://knpr.org/npr/2026-12-29/monster-storms-take-aim-at-california-with-huge-amounts-of-rain-and-snow-possible) — *GDELT/knpr.org*
+### Middle East (25)
+- [Will Iran target a Gulf State by January 31, 2027?](https://polymarket.com/market/will-iran-target-a-gulf-state-by-january-31-2027-20261214) — *Market/Polymarket*
+- [The challenge for Secretary of State Marco Rubio is turning a few dozen airstrikes into something meaningful at a time when few Americans believe Cuba poses a threat to the U.S. and much of the country is already weary from the Iran war. https://wapo.st/4kk1eEA - Facebook](https://news.google.com/rss/articles/CBMi3gFBVV95cUxQb1NURlZvb0N2YnhybjVfUWZDYWxSUkdZNHpJTExWMHZYZXdEVEF2WmFPOFgxWEltUFdkdExaRXZzQ3U5U3hvZ2FJbHpTREdQQzM0MFJwSG1vWEIxdzZpQlE0M0xwM0gtU1hhTTlpV0U2WEs0Y2VGcXZnZURpelk1Q1JXVFZKOWRGcnJOMGxGMExEOVpzN2NOTlpucW1vZEpwU2FBNEpDN0RLT1lOT0lPLWhwVURqaTloendrZVNmMmg0OVAta2h0MHAyaUt3ZDdYNEw2UTRUTWFjc0JGenc?oc=5) — *Reuters World (via Google News)*
+- [At least 22 vessels attacked in Strait of Hormuz in December, maritime security report says - Anadolu Ajansı](https://news.google.com/rss/articles/CBMi2gFBVV95cUxNeThaZDVUMGdEQ2dKdHRFY3owMTJZZ3VYb3gzSTJTOG1YQW9yejZqdFhmSE1fWXVLWmkxUmxsRHhjY3BrWkZ4WWhtVkVpU1VxUkF4ZkVzNDhhSldTN3o0UjliMjlhQ0pCWkFaSjBSVzZUNG1VQ0FXQVVhTFAtbXJoOVBIa0JsU0hZQ2FNeENCcnQxck9HT01PZmpoaFVFRi1QWmwzRkE3Z3hSUTBIV2dpOW03LXM5V3Bqcl8xRWhheWY5UWYzLWJuNnFmMnJ6TEpzS2NzaklGaGhKQQ?oc=5) — *Reuters World (via Google News)*
+- [Shafaq News..Iraq’s 2026 diplomacy: Regional gains, domestic limits - شفق نيوز](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQemlCWTJkMGtRRnZTY2lSSXF5b0RyMVZPVFVid2YzNDZwZ3J4VXVyZEJHT1RBWGgzbXBBaU1LSGJLX19ScXFPSVZwdnc5aVJoWXE1b05xNURYbGE3SkpPdzRwdFJ3bGVpMzAwY2FUYm1LamNfSlBVaXlDV2lyTzFLVkgzWlY5WERJ?oc=5) — *Reuters World (via Google News)*
+- [Israel braces for possible Iranian missile attacks as Donald Trump weighs new strikes - The Jerusalem Post](https://news.google.com/rss/articles/CBMibkFVX3lxTFB5dGk5MlJBbDlheGRjdm5sRFRKMW9nRGp2UmxnZ2JuS215M21vbEhvRkFsNWk2LXBXWHRONGdxWnBwdmJ5b3pCejk0eHJYUVZvaFJOZk9QaGpEZXJGaXBteEVlZTVnbFJ4UHhUUVZR?oc=5) — *Reuters World (via Google News)*
+- [What Changed for Syria’s Kurds in 2026 - Middle East Forum](https://news.google.com/rss/articles/CBMif0FVX3lxTE5XTV9wdlcxNjI3aWQ0aDU3NmhZcUV0aHRJZnh4REVFcVlfeWVVa2k0WTd4UkRPRnkxU2VZU0dRTWY5eXpNV3F0NFhOT3hHcW5iNGgteFQ0NUlXRDZ3TVYwMUFCbTlHc2pLRUQ0c3JocUpKMVQzNTRqTUpDSTgtQ2s?oc=5) — *Reuters World (via Google News)*
+- [Iran warns against renewed U.S. strikes as Israel braces for possible escalation - Haaretz](https://news.google.com/rss/articles/CBMimgJBVV95cUxPWWlxdEd4czZGanRFVVduODdNN2Z1cVVteU9BMk9OWmEwb3RaWmhQMGNxR1ZsakFjLUZPWEFqdkdweFJrQTdndHBidWdqQzljSGpBMUIxUUZsbVpJWXlzRF9zQ1I5dllrZUlvWlZqNXR4NlNISnpkOGNOeE5WdXVRamxMUXl5bTJmY0I4U2JsVFN3VmU4SUsyWFVfQnFHckpiS3RDVW51aXBmdmhpSy1obEZMY0pScjd6U29IbC0yRG9yN2htaEFfRkxHcTJaeFR6aGQ2UjVfSHRLN2xLalRmOHR3dGVnWWN5YVdOUHhlWjhvMWZxNWxsOU1VenM0aUU4cUIxOG1UU0xmazFYT0kyWG9VdnpZQ0hNX3c?oc=5) — *Reuters World (via Google News)*
+- [Israel on high alert amid prospect of US strikes on Iran within days: Reports - Anadolu Ajansı](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNZ2hWLXEyMldmeXowcHh1V3dvd0dfc3B2cEprMHlNRjBkd0lLSi1JcHRSMmg2SjFfOV9fVTA1U1ZtcTVjTUpDbFhwQW5TQ292U2ZfR05BMmNsVmlIbHhaZk1HQ2ZXNTlpb1UwU1ltQkc5dlFJWEVzdC14TFZ6U3gzd05scGpYck9ncUZaYUFpUDQtQnhacFJWbzRYSFhBM00tV1VyLWVzTndzdnBTcHBHSEF0SWV3cWE4?oc=5) — *Reuters World (via Google News)*
 
-### Greece (12)
-- [Σαουδική Αραβία : Νέο πλήγμα των Χούθι σε διυλιστήριο της Τζαζάν – Χτύπησαν τάνκερ](https://www.kathimerini.gr/world/564683689/saoydiki-aravia-neo-pligma-ton-choythi-se-diylistirio-tis-tzazan-chtypisan-tanker/) — *GDELT/kathimerini.gr*
-- [Τραγωδία στη Θεσσαλονίκη : Αυτοκίνητο έπεσε στη θάλασσα μπροστά στο Μέγαρο Μουσικής](https://www.epikaira.gr/tragodia-sti-thessaloniki-aftokinito-epese-sti-thalassa-brosta-sto-megaro-mousikis/) — *GDELT/epikaira.gr*
-- [Σε διπλωματική απομόνωση οι ΗΠΑ για την επίθεση στην Κούβα](https://www.kathimerini.gr/world/564683191/se-diplomatiki-apomonosi-oi-ipa-gia-tin-epithesi-stin-koyva/) — *GDELT/kathimerini.gr*
-- [Σφυροκόπημα των ΗΠΑ στον ΟΗΕ για την απρόκλητη επίθεση στην Κούβα](https://www.news247.gr/kosmos/sfirokopima-ton-ipa-ston-oie-gia-tin-aprokliti-epithesi-stin-kouva/) — *GDELT/news247.gr*
-- [Γιατί ένα αθηναϊκό αγγείο του 5ου αιώνα π . Χ . δείχνει τους Πέρσες να νικούν τους Ελληνες ;](https://www.kathimerini.gr/opinion/interviews/564624682/giati-ena-athinaiko-aggeio-toy-5oy-aiona-p-ch-deichnei-toys-perses-na-nikoyn-toys-ellines/) — *GDELT/kathimerini.gr*
-- [Βραζιλία : Αγνοείται ο τερματοφύλακας της Σάντος μετά από τραγωδία με ταχύπλοα](https://www.news247.gr/kosmos/vrazilia-agnoeitai-o-termatofilakas-tis-santos-meta-apo-tragodia-me-taxiploa-treis-nekroi/) — *GDELT/news247.gr*
-- [Σαουδική Αραβία : Επίθεση στο διυλιστήριο της Τζαζάν](https://www.news247.gr/kosmos/saoudiki-aravia-epithesi-sto-diilistirio-tis-tzazan/) — *GDELT/news247.gr*
-- [Η ρομαντική απόδραση της Κέιτι Πέρι και του Τζάστιν Τριντό στη Σάντα Μπάρμπαρα : Τα φιλιά και οι αγκαλιές πάνω σε σκάφος](https://www.inewsgr.com/97/i-romantiki-apodrasi-tis-keiti-peri-kai-tou-tzastin-trinto-sti-santa-barbara-ta-filia-kai-oi-agkalies-pano-se-skafos.htm) — *GDELT/inewsgr.com*
-
-### Russia (8)
-- [Attack on Cuba is a project of Trump Administration , not of American people : Jeffrey Sachs urges UNSC to act on strikes , fuel blockade](http://www.europesun.com/news/279532775/attack-on-cuba-is-a-project-of-trump-administration-not-of-american-people-jeffrey-sachs-urges-unsc-to-act-on-strikes-fuel-blockade) — *GDELT/europesun.com*
-- [Сергей Лавров : Европа обвиняет Россию во всех смертных грехах](https://ria.ru/20261230/rossiya-2142360449.html) — *GDELT/ria.ru*
-- [Aggressive , barbaric : Kim Jong Un condemns US strikes on Cuba , signals  good feelings  for Trump](http://www.europesun.com/news/279532866/aggressive-barbaric-kim-jong-un-condemns-us-strikes-on-cuba-signals-good-feelings-for-trump) — *GDELT/europesun.com*
-- [Bloomberg : Рубио пригрозил Кубе ударами после беседы с внуком Кастро](https://tvzvezda.ru/news/20261230924-05KJ3.html) — *GDELT/tvzvezda.ru*
-- [В Таиланде затонул катер с русскоговорящими туристами](https://ria.ru/20261230/tailand-2142394778.html) — *GDELT/ria.ru*
-- [Иранские экологи оценили ущерб от разливов нефти в Ормузском проливе](https://vestikavkaza.ru/news/iranskie-ekologi-ocenili-userb-ot-razlivov-nefti-v-ormuzskom-prolive.html) — *GDELT/vestikavkaza.ru*
-- [Ледовую переправу на Ольхон рассчитывают открыть в середине февраля 2027 года](https://i38.ru:443/baykal-pervie/ledovuiu-perepravu-na-olchon-rasschitivaiut-otkrit-v-seredine-fevralya-2027-goda) — *GDELT/i38.ru*
-- [В Иркутске вечером 29 декабря случилась коммунальная авария у ТЦ « Абсолют » на Рабочего Штаба](https://i38.ru:443/zhkch-pervie/v-irkutske-vecherom-29-dekabrya-sluchilas-kommunalnaya-avariya-u-tts-absoliut-na-rabochego-shtaba) — *GDELT/i38.ru*
-
-### Indo-Pacific (6)
-- [Andreeva wins in South Korea as tennis stars balance burnout and big money](https://www.aljazeera.com/sports/2026/12/30/andreeva-wins-in-south-korea-as-tennis-stars-balance-burnout-and-big-money?traffic_source=rss) — *Al Jazeera*
-- [Dune to show in China after premiere cancelled over Dalai Lama row](https://www.aljazeera.com/news/2026/12/30/dune-to-show-in-china-after-premiere-cancelled-over-dalai-lama-row?traffic_source=rss) — *Al Jazeera*
-- [China support for Pak post Pahalgam attack undercut effort to improve relations with India : Pentagon Report](http://www.shanghainews.net/news/279532808/china-support-for-pak-post-pahalgam-attack-undercut-effort-to-improve-relations-with-india-pentagon-report) — *GDELT/shanghainews.net*
-- [China calls Taiwan independence a  dead end , warns against seeking foreign support amid tensions](http://www.shanghainews.net/news/279532852/china-calls-taiwan-independence-a-dead-end-warns-against-seeking-foreign-support-amid-tensions) — *GDELT/shanghainews.net*
-- [DPP attempt to seek  Taiwan independence  with foreign support is wishful thinking : mainland spokesperson](http://eng.chinamil.com.cn/2025xb/V_251452/16508608.html) — *GDELT/eng.chinamil.com.cn*
-- [Trump spune că Rubio e în contact „ oră de oră  cu liderii Cubei : „ Are discuții extrem de bune . Ce au spus Rusia și China în Consiliul de Securitate](https://hotnews.ro/trump-spune-ca-rubio-e-in-contact-ora-de-ora-cu-liderii-cubei-are-discutii-extrem-de-bune-ce-au-spus-rusia-si-china-in-consiliul-de-securitate-2445318) — *GDELT/hotnews.ro*
-
-### India (6)
-- [जेईई , नीट अन् सीयूईटीसाठी वारंवार नोंदणीची कटकट संपली !  एनटीए  कडून  माय एनटीए प्रोफाइल  सुरू ; वाचा कशी करायची नोंदणी](https://maharashtratimes.com/career/career-news/my-nta-profile-launched-no-more-repeated-registration-for-jee-neet-cuet-and-ugc-net-heres-how-to-register-once/articleshow/137161936.cms) — *GDELT/maharashtratimes.com*
-- [काँग्रेस उमेदवार जिंकू शकेल अशाच जागा सोडणार ; समाजवादी पक्षाने केले स्पष्ट , बैठकीकडे लक्ष - Marathi News | up assembly election 2027 congress will only give seats where candidates can win samajwadi party makes it clear](https://www.lokmat.com/national/up-assembly-election-2027-congress-will-only-give-seats-where-candidates-can-win-samajwadi-party-makes-it-clear-a719/) — *GDELT/lokmat.com*
-- [lessons from the past welcoming the future](https://www.prabhasakshi.com/column/lessons-from-the-past-welcoming-the-future) — *GDELT/prabhasakshi.com*
-- [इन्फोसिसच्या कर्मचाऱ्यांना मिळणार पगारवाढ ; ९ महिन्यांची थकबाकीही खात्यात जमा होणार](https://www.lokmat.com/business/news/infosys-employees-will-get-a-huge-salary-hike-9-months-arrears-will-also-be-credited-to-their-accounts-a732/) — *GDELT/lokmat.com*
-- [ആന്ധ്ര വനത്തിലെ മാവോയിസ്റ്റ് ആയുധ നിർമാണശാല തകർത്തു ; വൻ ആയുധശേഖരം പിടിച്ചെടുത്തു](https://www.mathrubhumi.com/news/india/maoist-arms-manufacturing-unit-busted-andhra-forest-ptimlwkwesnr8) — *GDELT/mathrubhumi.com*
-- [ഗ്രീസിൽ ജനുവരി ഒന്നുമുതൽ 15 വയസ്സിൽ താഴെയുള്ള കുട്ടികൾക്ക് സമൂഹമാധ്യമ വിലക്ക് ; നടപ്പാക്കുന്ന ആദ്യ യൂറോപ്യൻ രാജ്യം](https://www.mathrubhumi.com/news/world/greece-social-media-ban-under-15-eu-first-ptimlcwp34lal) — *GDELT/mathrubhumi.com*
-
-### Middle East (6)
-- [Indian sailor killed in attack on vessel in Hormuz](https://theshillongtimes.com/2026/12/30/indian-sailor-killed-in-attack-on-vessel-in-hormuz/) — *GDELT/theshillongtimes.com*
-- [Iran Kritik Korsel karena Angkatan Lautnya Perluas Daerah Operasional ke Dekat Selat Hormuz](https://www.jawapos.com/internasional/2612300368/iran-kritik-korsel-karena-angkatan-lautnya-perluas-daerah-operasional-ke-dekat-selat-hormuz) — *GDELT/jawapos.com*
-- [Israel considers 427 new settlement homes in occupied West Bank](https://www.aljazeera.com/news/2026/12/30/israel-considers-427-new-settlement-homes-in-occupied-west-bank?traffic_source=rss) — *Al Jazeera*
-- [UK house price growth ground to a halt in 2026 as Iran war drove up inflation – business live](https://www.theguardian.com/business/live/2026/dec/30/uk-house-price-growth-interest-rates-stock-markets-latest-news-updates) — *The Guardian World*
-- [Between blueberries and a ‘ceasefire’: A year of fighting for life in Gaza](https://www.aljazeera.com/features/2026/12/30/between-blueberries-and-a-ceasefire-in-gaza-a-year-of-fighting-for-life?traffic_source=rss) — *Al Jazeera*
-- [Can Iraq Disarm Iran-Backed Militias Without Triggering a New Security Crisis? - Modern Diplomacy](https://news.google.com/rss/articles/CBMitwFBVV95cUxNZlNRc0VGVnNqMG5uN3FLR1FPeU5yMFE4bVprY1E5amZDTEZ5UmdHQlNRZ1VIUDRIQkg0NzNZSGdwUFdoODYxSmRtRURaS0RqSWtabUotcUZYdXplQ2k3Q0dWZTdTZ2ZYYUphOW9PckRnMkFVUmxkUExxdGRWbGhqdDc2LWhHUTNhTVpWTF9LNkxsY3VpazZPWVh5TG9IYWdkaGg3N05YdXB6MmxjVE5WX2dXUjVtTFk?oc=5) — *Reuters World (via Google News)*
+### Indo-Pacific (10)
+- [Will China report at least 3 quadrillion AI token invocations per day before July 2027?](https://manifold.markets/jimbot/will-china-report-at-least-3-quadri) — *Market/Manifold*
+- [Will the US or China publicly confirm actual use of their bilateral AI incident notification channel in 2027?](https://manifold.markets/jimbot/will-the-us-or-china-publicly-confi) — *Market/Manifold*
+- [China Is Reportedly Buying Russian Military Refueling Aircraft. The Deal Could Extend Beijing's Air Power Far Beyond Its Borders. - International Business Times](https://news.google.com/rss/articles/CBMigwFBVV95cUxQcVpnN1kybV9yclpnNzRoa1B3M0VUc1YxTU41bDNTU0xUR05VeGJnM3dwRXFNbWZpZ1VwTGpZNHFMT21GdV82SUUyXzlDcC1yWWkzZHFVSWN2eUg5SDFMbUpZYXI4WmhqMHNnX3lkS3d3dmZDWU5KZnR2a0J3U04zeGd2NA?oc=5) — *Reuters World (via Google News)*
+- [2026 – China’s year of intensive, strategic major-power diplomacy - South China Morning Post](https://news.google.com/rss/articles/CBMitwFBVV95cUxObDRMSkxwOU1VdUZ4RWJsVS1fUmxwV2o3MUIxY1gyckVFcnl3elp1b0tlQ0wyQUFKT1lNVWtjX3FzWE1KZ1hiRmRwOUtPbEV4d01RaVM0bmhRSjBYZDVMNnU3VXZHTzZMMWVhNU5UZmhiSFBKVVBmeUtfcVQzVTZPVkd0UzE4c25wRWNrbWpKYlhUdTRqMGV1anNjc0l3X2tZcDlaNnlrZGFpTTlDRGhnMHk2aVcwOHfSAbcBQVVfeXFMTkR0TTdjV1RVS2RMUE81RTI0MndvOC14ODF3cHZUTS0tdy1tUlJjU0c0ZzZyTjdmMGViT0NfVTgyWkN6NWxKRE5RSy1jWDVBYmd4R0M2RWx5bm80OXBCWHNqVF9Lb1h2eUhtZFdzdlZrTW1MenM5YkgydXJQWWQ3M0phRWhrR2JmTXRfXzMwNUMyd0JIcGhQNDZqT3B1b1lJTHNlNHp1bTh0ajVUdFZDbEwwU3JQUWQ0?oc=5) — *Reuters World (via Google News)*
+- [4 patrol boats delivered to ROK military to defend coasts near North Korea - NK News](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQzcyRWFfaG1WT3pubkkwelYxMHp5czVRTmJBTEJSNmYtQndfUDU4bFFIY1NGa0lqY2xmRGdoU0lfWUJ2cHItdC1CZ3JNNmtUQ2dZbGVTUUJ1aUJIbGV5TzFoekk1Y3lMVUowck5xSUFkRWxWMzZBT2wzaUJrR0kzeDBJa1lrX3liREh2NkV2cG13ekc2cHBINDJQS1VXM0ZRLURPeTY0LVJiUQ?oc=5) — *Reuters World (via Google News)*
+- [LIVE: At least 65 people dead as avalanche hits India-administered Kashmir](https://www.aljazeera.com/news/liveblog/2026/12/31/live-about-60-feared-dead-as-avalanche-hits-india-administered-kashmir?traffic_source=rss) — *Al Jazeera*
+- [Pentagon Details China’s Military Space Advances as U.S. Sets New Security Priorities - SpaceWatch.GLOBAL](https://news.google.com/rss/articles/CBMiugFBVV95cUxPdWpQaUd4SC1Ea3NhRkRoZk8ySjJ2YWd4QTNIZk1uUV9vY20zMndZUkIyM3QwRThaVGxicDRCa0hHOS02OVdXdzNjekdHN0NrcG1WbmNrNjJXTFpnSktNYlpIckphTi1XeWVDbWdaeG1MY0xiMzg3RjZucUtGLUN5dnV4cmZxbkxocENaS2RWTkktMWVBUmJNZXJWWGtmeG54Q2JOcDJ2MWc3ME5ZenhzQm9pQWlnaFNwOEE?oc=5) — *Reuters World (via Google News)*
+- [At least 65 dead as avalanche hits village in India-administered Kashmir](https://www.aljazeera.com/news/2026/12/31/heaviest-snowfall-in-decades-kills-at-least-25-people-in-kashmir?traffic_source=rss) — *Al Jazeera*
 
 ### Europe (5)
-- [Trump asegura que EU mantiene conversaciones  sumamente positiva con Cuba](https://planoinformativo.com/1190742/trump-asegura-que-eu-mantiene-conversaciones-sumamente-positivas-con-cuba) — *GDELT/planoinformativo.com*
-- [Zelenskyy slams Russia Cuba solidarity amid planned strikes | News](https://jamaica-gleaner.com/article/news/20261230/zelenskyy-slams-russias-cuba-solidarity-amid-planned-strikes) — *GDELT/jamaica-gleaner.com*
-- [How Elon Musk became a one - man superpower in the Ukraine war](https://www.hindustantimes.com/world-news/how-elon-musk-became-a-one-man-superpower-in-the-ukraine-war-101798612524420.html) — *GDELT/hindustantimes.com*
-- [Tens of thousands left without power as Russia strikes Ukraine ahead of New Year ceasefire](https://cyprusnews.eu/cnn-kosmos/tens-of-thousands-left-without-power-as-russia-strikes-ukraine-ahead-of-new-year-ceasefire/) — *GDELT/cyprusnews.eu*
-- [Ballisztikus rakétákkal támadták Kijevet , kelet - európai NATO - tagállamokat fenyegetett Moszkva – Híreink az orosz - ukrán háborúról kedden](https://www.portfolio.hu/global/20261230/ballisztikus-raketakkal-tamadtak-kijevet-kelet-europai-nato-tagallamokat-fenyegetett-moszkva-hireink-az-orosz-ukran-haborurol-kedden-886209) — *GDELT/portfolio.hu*
+- [Turkiye expects return to F-35 programme after removal of S-400s](https://www.aljazeera.com/news/2026/12/31/turkiye-expects-return-to-f-35-programme-after-removal-of-s-400s?traffic_source=rss) — *Al Jazeera*
+- [Europe’s New Russia Sanctions Reveal a Deeper Security Fear - Crude Oil Prices Today | OilPrice.com](https://news.google.com/rss/articles/CBMipgFBVV95cUxPNFdjUU42cF9kdWlRa3ZEaTJnNkpQOEZheThSQm9DVW5oVTROUG5jUl9VQnB4N3hhd21SUm9SaG84V1EtTTZ1R2pZYzhoTlMxNTR1YVB6NzdCbmlmWG1fWWpQVDdCMFRRVDlXYVFCRVVnNk5NMF82cGozWWptRDVLNUVqVHk5ZEdKMkx5cDdBaUVjNGtyVEpzcVRDYmVVcWIwYk9NRGxB?oc=5) — *Reuters World (via Google News)*
+- [Germany Convicts Two Businessmen for Selling Machine Tools to Russia Despite Sanctions - Мілітарний](https://news.google.com/rss/articles/CBMiugFBVV95cUxPNG01aGE3b2M1LVEwNlp6dFFMUDdwWVVwb1BDV3VHY05LMnFMbFJyQUIycGdZTlhDRG1hWGt5VkRFMlNSbTZIQ1lNSFFvVG11OEJVa212RUZOVmxSdzRfc2NvUlA5NDVUSG9xc1BGVVRlZlBhejVWZU9Xb2FPQjVBVzhPdWE5Y2gxamhtdEdNMWtaUWNzQWM3SjdmYVo4eWQzQzlhSDhULVVjWGJxSUkteFVQWWVkWEpMOHc?oc=5) — *Reuters World (via Google News)*
+- [ICC urges EU to act 'now' to protect it against US sanctions - AFP.com](https://news.google.com/rss/articles/CBMiS0FVX3lxTE9FZjNXMU1aVEg2TU1HM2thTmtWdTNDNFVFUWpUeEEzcmo5MnZOendzeDN3bXE3QVltc1hFc25wQm5DaUpsYVd6V0g1RQ?oc=5) — *Reuters World (via Google News)*
+- [Chinese engines are powering new wave of Russian drones, experts say](https://www.theguardian.com/world/2026/dec/31/russia-drones-engines-made-china-ukraine) — *The Guardian World*
 
-### Italy (4)
-- [Ucraina , attacchi russi prima della tregua : Kiev sotto le bombe e 223 minatori bloccati sottoterra • Vivere San Benedetto](https://www.viveresanbenedetto.it/altrigiornali/14/240988-2026) — *GDELT/viveresanbenedetto.it*
-- [Raid russi nella notte su Kiev , un morto e quattro feriti](https://www.bresciaoggi.it/news/mondo/raid-russi-nella-notte-su-kiev-un-morto-e-quattro-feriti-1.13224534) — *GDELT/bresciaoggi.it*
-- [Ucraina , attacchi russi prima della tregua : Kiev sotto le bombe e 223 minatori bloccati sottoterra](https://www.adnkronos.com/internazionale/esteri/guerra-ucraina-russia-news-oggi-20-dicembre-2026_48RDqDJaHCVIDmb0Tq1sv5) — *GDELT/adnkronos.com*
-- [Raid russi nella notte su Kiev , un morto e quattro feriti - Europa](https://www.ansa.it/sito/notizie/mondo/europa/2026/12/30/raid-russi-nella-notte-su-kiev-un-morto-e-quattro-feriti_60f0fe30-2dcc-48e4-8dd9-f26a82b03bf1.html) — *GDELT/ansa.it*
+### Africa (4)
+- [Al Jazeera cameraman killed in drone strike on hotel in Sudan](https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss) — *BBC World*
+- [Al Jazeera journalist killed in Sudan: Remembering 25 fallen colleagues](https://www.aljazeera.com/news/2026/12/31/al-jazeera-journalist-killed-in-sudan-remembering-25-fallen-colleagues?traffic_source=rss) — *Al Jazeera*
+- [Al Jazeera mourns cameraman Eltayib Hassan killed in Sudan strike](https://www.aljazeera.com/video/newsfeed/2026/12/31/al-jazeera-mourns-cameraman-eltayib-hassan-killed-in-sudan-strike?traffic_source=rss) — *Al Jazeera*
+- [On the streets of Sudan, hopes of unity fade as war barrels into 2027](https://www.aljazeera.com/news/2026/12/31/on-the-streets-of-sudan-hopes-of-unity-fade-as-war-barrels-into-2027?traffic_source=rss) — *Al Jazeera*
 
-### South Korea (3)
-- [통합 1년 만에  성과급 763 % 역대 최대 … HD현대중공업 , 두둑한 연말](https://www.ddaily.co.kr:443/page/view/2026123015594780071) — *GDELT/ddaily.co.kr*
-- [미 쿠바 공습에  말로만 연대 … 우방도 트럼프 눈치 보기](https://www.hani.co.kr/arti/international/international_general/1294355.html) — *GDELT/hani.co.kr*
-- [제주 해안 기름 유출에 CU 물류망 가동 … 방제 현장 긴급 지원](https://www.ddaily.co.kr:443/page/view/2026123016132144224) — *GDELT/ddaily.co.kr*
-
-### Singapore (3)
-- [Zhoushan Conducts 1 , 150 MT Green Ammonia Bunkering Operation Ship & Bunker](https://shipandbunker.com/news/apac/366667-zhoushan-conducts-1150-mt-green-ammonia-bunkering-operation) — *GDELT/shipandbunker.com*
-- [Methanol - Ready Tanker Delivered to Nanjing Tanker Corporation Ship & Bunker](https://shipandbunker.com/news/world/272680-methanol-ready-tanker-delivered-to-nanjing-tanker-corporation) — *GDELT/shipandbunker.com*
-- [US strike on Cuba : Markets muted , oil risks remain](https://www.businesstimes.com.sg/singapore/us-strike-cuba-islands-weak-global-links-see-muted-impact-markets) — *GDELT/businesstimes.com.sg*
-
-### Ghana (3)
-- [Monster storms take aim at California with huge amounts of rain and snow possible – Ghanamma . com](https://www.ghanamma.com/2026/12/30/monster-storms-take-aim-at-california-with-huge-amounts-of-rain-and-snow-possible-3/) — *GDELT/ghanamma.com*
-- [Direct threat or pretext : Do US claims of a Cuban drone arsenal hold up ? – Ghanamma . com](https://www.ghanamma.com/2026/12/30/direct-threat-or-pretext-do-us-claims-of-a-cuban-drone-arsenal-hold-up-17/) — *GDELT/ghanamma.com*
-- [Krebs Geo Did Not Load Or Offload Cargo At Takoradi Port ; Vessel Only Docked For Fresh Water And Bunkering Service – NACOC – Ghanamma . com](https://www.ghanamma.com/2026/12/30/krebs-geo-did-not-load-or-offload-cargo-at-takoradi-port-vessel-only-docked-for-fresh-water-and-bunkering-services-nacoc-22/) — *GDELT/ghanamma.com*
-
-### Spain (3)
-- [« Subí a ese crucero para curarme , me enamoré y esa fue mi perdición »](https://www.larioja.com/sociedad/subi-crucero-curarme-enamore-perdicion-20261230073413-ntrc.html) — *GDELT/larioja.com*
-- [La bomba que retrasó la llegada de la paz al País Vasco](https://www.larioja.com/nacional/bomba-retraso-llegada-paz-pais-vasco-20261230075130-ntrc.html) — *GDELT/larioja.com*
-- [El acuerdo de PP y Vox entra en terreno incierto : Feijóo empuja para gobernar juntos pero Abascal no descarta un apoyo  ley a ley](https://www.20minutos.es/nacional/acuerdo-pp-vox-entra-terreno-incierto-feijoo-empuja-para-gobernar-juntos-pero-abascal-no-descarta-un-apoyo-ley-ley_7078831_0.html) — *GDELT/20minutos.es*
-
-### Israel (3)
-- [75 ألف شهيد و176 ألف مصاب حصيلة الحرب الإسرائيلية على غزة](https://pnn.ps/news/731951) — *GDELT/pnn.ps*
-- [النفط يتراجع والذهب يستقر وسط ترقب بيانات أميركية](https://pnn.ps/news/731952) — *GDELT/pnn.ps*
-- [לחץ נפשי בהיריון נקשר ללחץ דם גבוה יותר בגיל 17](https://www.hayadan.org.il/psychological-stress-pregnancy-six-day-war-blood-pressure) — *GDELT/hayadan.org.il*
-
-### Madagascar (2)
-- [美軍最新報告 ： 解放軍提升聯合作戰能力 ， 未再重申2027攻台時間表 | 李靖棠 | 新聞](https://www.storm.mg/article/11195980) — *GDELT/storm.mg*
-- [國台辦稱福建漁船救助6名台灣船員 ！ 宜蘭漁船24日在彭佳嶼外海失火 | 中央社 | 新聞](https://www.storm.mg/article/11196019) — *GDELT/storm.mg*
-
-### Bulgaria (2)
-- [Първо помислихме , че са фойерверки , но след това чухме доста силни експлозии : Българин разказва от първо лице за ударите в Куба](https://www.ruse24.bg/novini/Bylgaria/Purvo-pomislihme-che-sa-foierverki-no-sled-tova-chuhme-dosta-silni-eksplozii-Bulgarin-razkazva-ot-purvo-lice-za-udarite-v-Kuba-3079146) — *GDELT/ruse24.bg*
-- [Българи са били на 300 метра от ударите в Хавана](https://fakti.bg/bulgaria/1115952-balgari-se-ukrili-na-300-metra-ot-udarite-v-havana) — *GDELT/fakti.bg*
-
-### China (2)
-- [Aggressive , barbaric : Kim Jong Un condemns US strikes on Cuba , signals  good feelings  for Trump](http://www.shanghainews.net/news/279532866/aggressive-barbaric-kim-jong-un-condemns-us-strikes-on-cuba-signals-good-feelings-for-trump) — *GDELT/shanghainews.net*
-- [美以伊战事影响外溢 中东面临安全危机](https://baijiahao.baidu.com/s?id=1885978113462448030) — *GDELT/baijiahao.baidu.com*
-
-### Vietnam (2)
-- [Giá xăng dầu trưa hôm nay 30 / 12 / 2026 : Dầu diesel giảm 3 . 997 đồng / lít , xăng E10 giảm 470 đồng / lít sau hơn 1 tháng](https://ngoisao.vn/theo-dong-su-kien/tin-nong-trong-ngay/gia-xang-dau-trua-hom-nay-30-12-2026-dau-diesel-giam-3997-dong-lit-xang-e10-giam-470-dong-lit-sau-hon-1-thang-d498520.html) — *GDELT/ngoisao.vn*
-- [Giá vàng hôm nay trưa 30 / 12 : Vàng SJC , vàng 9999 giảm sâu , người mua đầu tháng mất hơn 7 triệu đồng / lượng](https://ngoisao.vn/theo-dong-su-kien/tin-nong-trong-ngay/gia-vang-hom-nay-trua-30-12-vang-sjc-vang-9999-giam-sau-nguoi-mua-dau-thang-mat-hon-7-trieu-dong-luong-d498521.html) — *GDELT/ngoisao.vn*
-
-### Americas (1)
-- [Trump’s ‘fever dream’ plans in Cuba will fail, US Latin America expert says](https://www.theguardian.com/world/2026/dec/30/donald-trump-fever-dream-cuba-former-latin-america-expert) — *The Guardian World*
-
-### Germany (1)
-- [50 Menschen demonstrieren in Frankenberg gegen US - Militärschlag auf Kuba](https://www.hna.de/lokales/frankenberg/frankenberg-eder-ort305273/50-menschen-demonstrieren-in-frankenberg-gegen-us-militaerschlag-auf-kuba-94658232.html) — *GDELT/hna.de*
-
-### Canada (1)
-- [At Miami Our Lady of Charity shrine , cheers for US strikes mix with fears for relatives in Cuba](https://www.wellandtribune.ca/news/world/at-miami-s-our-lady-of-charity-shrine-cheers-for-us-strikes-mix-with-fears-for-relatives-in-cuba/article_329a7849-61e7-54d8-885f-5498cabcd12c.html) — *GDELT/wellandtribune.ca*
-
-### Ukraine (1)
-- [Понад 2100 орків та воєнна техніка - втрати окупантів за минулу добу - Новини Івано - Франківська](https://pravda.if.ua/ponad-2100-orkiv-ta-voyenna-tehnika-vtraty-okupantiv-za-mynulu-dobu/) — *GDELT/pravda.if.ua*
-
-### Egypt (1)
-- [موعد مباراة الأهلي وبتروجت والزمالك في دور الـ16 بكأس مصر 2027 والقنوات الناقلة](https://elbadil.com/885410/ahly-petrojet-zamalek-egypt-cup-round-16-2027/) — *GDELT/elbadil.com*
-
-### Lithuania (1)
-- [USA zaatakowały Kubę . Uderzenia w zakłady wojskowe , Rubio ma negocjować – Kurier Wileński](https://kurierwilenski.lt/2026/12/28/usa-zaatakowaly-kube-uderzenia-w-zaklady-wojskowe-rubio-ma-negocjowac/) — *GDELT/kurierwilenski.lt*
-
-### Australia (1)
-- [Trump defiant amid pressure to justify Cuba attack](https://www.theadvocate.com.au/story/9415110/trump-defiant-amid-pressure-to-justify-cuba-attack/) — *GDELT/theadvocate.com.au*
-
-### Brazil (1)
-- [Mineradora ligada a Trump busca retomar operaes em Cuba - 30 / 12 / 2026 - Negócios](https://c-level.folha.uol.com.br/negocios/2026/12/mineradora-canadense-com-investidor-ligado-a-trump-busca-retomar-operacoes-em-cuba.shtml) — *GDELT/c-level.folha.uol.com.br*
-
-### Austria (1)
-- [Meinl - Reisinger : UNO ist nicht ersetzbar](https://www.vol.at/meinl-reisinger-uno-ist-nicht-ersetzbar/11708903) — *GDELT/vol.at*
-
-### Slovak Republic (1)
-- [Kubánsky režim - 24hod . sk](https://www.24hod.sk/spravy/kubansky-rezim.html) — *GDELT/24hod.sk*
-
-### Romania (1)
-- [Ce prăjituri să pregătești pentru masa de Revelion 2027 . Două rețete festive recomandate de bucătari profesioniști](https://www.digi24.ro/magazin/stil-de-viata/culinar/ce-prajituri-sa-pregatesti-pentru-masa-de-revelion-2027-doua-retete-festive-recomandate-de-bucatari-profesionisti-4099023) — *GDELT/digi24.ro*
-
-### Armenia (1)
-- [« НИ ОДИН ВЕТЕР НЕ БУДЕТ ПОПУТНЫМ , ЕСЛИ НЕ ЗНАЕШЬ , КУДА ПЛЫТЬ »](https://golosarmenii.am/ni-odin-veter-ne-budet-poputnym-esli-ne-znaesh-kuda-plyt/) — *GDELT/golosarmenii.am*
-
-### Guam (1)
-- [Astumbo Middle School , NCTS Guam bring holiday joy to students](https://www.guampdn.com/lifestyle/astumbo-middle-school-ncts-guam-bring-holiday-joy-to-students/article_3b374f3d-0312-43c4-a2e7-e405706b0d3c.html) — *GDELT/guampdn.com*
-
-### Kazakhstan (1)
-- [Рубио начал переговоры с властями Кубы после удара США](https://kazpravda.kz/n/rubio-nachal-peregovory-s-vlastyami-kuby-posle-udara-ssha/) — *GDELT/kazpravda.kz*
-
-### Switzerland (1)
-- [Raid russi su Kiev prima della tregua di Capodanno](https://www.ticinonews.ch/estero/raid-russi-su-kiev-prima-della-tregua-di-capodanno-449637) — *GDELT/ticinonews.ch*
-
-### Puerto Rico (1)
-- [Sesión de la ONU rechaza ataque de EE . UU . a Cuba y pide levantar el embargo](https://www.metro.pr/noticias/2026/12/30/sesion-de-la-onu-rechaza-ataque-de-ee-uu-a-cuba-y-pide-levantar-el-embargo/) — *GDELT/metro.pr*
-
-### Ireland (1)
-- [Forecasting the world in 2027 : Will Marine Le Pen become French president ? Will Hamas disarm ?](https://www.irishtimes.com/world/2026/12/30/forecasting-the-world-in-2027-will-marine-le-pen-become-french-president-will-hamas-disarm/) — *GDELT/irishtimes.com*
-
-### Macedonia (1)
-- [Трамп : Иран можеби ѝ доставувал оружје на Куба](https://telma.com.mk/%D0%B2%D0%B5%D1%81%D1%82%D0%B8/svet/tramp-iran-mozhebi-%D1%9D-dostavuval-oruzhje-na-kuba/) — *GDELT/telma.com.mk*
-
-### Turkey (1)
-- [Arap Birliğinden ramazan boyunca ateşkes çağrısı – Güncel Haberler , Son Dakika Haberleri , Turktime Haber Portalı](https://www.turktime.com/haber/arap-birligi-nden-ramazan-boyunca-ateskes-cagrisi/761489) — *GDELT/turktime.com*
-
-### Colombia (1)
-- [Ataque con drones del ELN en Amalfi : muere el soldado Jonatan Pascal Patiño y dos más resultan heridos](https://www.minuto30.com/ataque-drones-eln-amalfi-soldado-jonatan-pascal-patino/2467062/) — *GDELT/minuto30.com*
-
-### Cyprus (1)
-- [« Η Κούβα δεν είναι μόνη » – Μήνυμα αλληλεγγύης από την Κύπρο](https://dialogos.com.cy/i-koyva-den-einai-moni-minyma-allileggyis-apo-tin-kypro/) — *GDELT/dialogos.com.cy*
+### Americas (3)
+- [Epstein allegedly trafficked woman from UK to New Mexico ranch, report says](https://www.theguardian.com/us-news/2026/dec/31/epstein-allegedly-trafficked-woman-from-uk-to-new-mexico-ranch-report-says) — *The Guardian World*
+- [UK woman trafficked to Epstein ranch, New Mexico investigation alleges](https://www.bbc.co.uk/news/articles/c39ww88kpjpro?at_medium=RSS&at_campaign=rss) — *BBC World*
+- [Regional Security Alert: Caribbean - U.S. Embassy & Consulates in Brazil (.gov)](https://news.google.com/rss/articles/CBMia0FVX3lxTE9uLWdvbkcyZDVVeTRhNy1yWS1qaloyNEozT0NxLTJUWl9HVUY3d2d1R1ZFUVNiTUQtRllJc1hveXBCOE93VWsxZHRmSkYtYjBGdTNYbVRjVG0xRVd6N3A0Y1llM3M3VHBtdHEw?oc=5) — *Reuters World (via Google News)*
 
 ---
 *No LLM key set — this is the free grouped digest. Set `ANTHROPIC_API_KEY` for a synthesized brief.*
